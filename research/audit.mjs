@@ -47,10 +47,27 @@ const variants = (val) =>
 const en = catalog("en-US");
 for (const locale of ["sv-SE", "ja-JP"]) {
   const target = catalog(locale);
+  const categories = new Intl.PluralRules(locale).resolvedOptions()
+    .pluralCategories;
+  const suffixGroups = Object.keys(en ?? {})
+    .filter((k) => k.endsWith("_one") && en[k.slice(0, -4) + "_other"])
+    .map((k) => k.slice(0, -4));
+  const excluded = Object.keys(en ?? {}).filter(
+    (k) =>
+      suffixGroups.includes(k.slice(0, -4)) &&
+      k.endsWith("_one") &&
+      !categories.includes("one"),
+  );
   const report = {
     sourceKeys: en ? Object.keys(en).length : null,
     targetKeys: target ? Object.keys(target).length : 0,
+    logicalMessages: en ? Object.keys(en).length - suffixGroups.length : null,
+    inapplicablePluralKeys: excluded,
+    missingLiteralKeys: en ? Object.keys(en).filter((k) => !target?.[k]) : null,
     missing: en ? [] : null,
+    extraTargetKeys: en
+      ? Object.keys(target ?? {}).filter((k) => !(k in en))
+      : null,
     identical: [],
     placeholderMismatch: [],
     renderedSameAsEnglish: [],
@@ -58,6 +75,7 @@ for (const locale of ["sv-SE", "ja-JP"]) {
   };
   result.targets[locale] = report;
   for (const [k, v] of Object.entries(en ?? {})) {
+    if (excluded.includes(k)) continue;
     const value = target?.[k];
     if (!value || variants(value).some((t) => !t.trim())) {
       report.missing.push(k);

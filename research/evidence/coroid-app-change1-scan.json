@@ -1,0 +1,10 @@
+[
+  {
+    "code": "postal_code_format",
+    "path": "i18n.js",
+    "line": 68,
+    "column": 10,
+    "text": "^(?:[0-9]{5}|[0-9]{3} [0-9]{2}|[0-9]{3}-[0-9]{4})$",
+    "message": "A postal code is validated with one country's pattern; validate per country (the address's country), or accept any postal code."
+  }
+]

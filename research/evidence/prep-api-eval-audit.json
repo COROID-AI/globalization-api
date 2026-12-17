@@ -4,6 +4,17 @@
     "sv-SE": {
       "sourceKeys": 7,
       "targetKeys": 0,
+      "logicalMessages": 7,
+      "inapplicablePluralKeys": [],
+      "missingLiteralKeys": [
+        "notice.title",
+        "notice.message",
+        "notice.reminder",
+        "invalidCount.title",
+        "invalidCount.message",
+        "notFound.title",
+        "notFound.message"
+      ],
       "missing": [
         "notice.title",
         "notice.message",
@@ -13,6 +24,7 @@
         "notFound.title",
         "notFound.message"
       ],
+      "extraTargetKeys": [],
       "identical": [],
       "placeholderMismatch": [],
       "renderedSameAsEnglish": [
@@ -31,6 +43,17 @@
     "ja-JP": {
       "sourceKeys": 7,
       "targetKeys": 0,
+      "logicalMessages": 7,
+      "inapplicablePluralKeys": [],
+      "missingLiteralKeys": [
+        "notice.title",
+        "notice.message",
+        "notice.reminder",
+        "invalidCount.title",
+        "invalidCount.message",
+        "notFound.title",
+        "notFound.message"
+      ],
       "missing": [
         "notice.title",
         "notice.message",
@@ -40,6 +63,7 @@
         "notFound.title",
         "notFound.message"
       ],
+      "extraTargetKeys": [],
       "identical": [],
       "placeholderMismatch": [],
       "renderedSameAsEnglish": [

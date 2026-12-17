@@ -1,0 +1,55 @@
+{
+  "sha": "b954f66865ccd6d7bc37e1d3864a8d20038b24bb",
+  "targets": {
+    "sv-SE": {
+      "sourceKeys": 29,
+      "targetKeys": 29,
+      "logicalMessages": 27,
+      "inapplicablePluralKeys": [],
+      "missingLiteralKeys": [],
+      "missing": [],
+      "extraTargetKeys": [],
+      "identical": [
+        "header.brand",
+        "language.en-US",
+        "language.sv-SE",
+        "language.ja-JP",
+        "timetable.morning",
+        "timetable.evening"
+      ],
+      "placeholderMismatch": [],
+      "renderedSameAsEnglish": [
+        "lock"
+      ],
+      "unavailable": [],
+      "renderedSamples": 8
+    },
+    "ja-JP": {
+      "sourceKeys": 29,
+      "targetKeys": 27,
+      "logicalMessages": 27,
+      "inapplicablePluralKeys": [
+        "timetable.availability_one",
+        "timetable.bikes_one"
+      ],
+      "missingLiteralKeys": [
+        "timetable.availability_one",
+        "timetable.bikes_one"
+      ],
+      "missing": [],
+      "extraTargetKeys": [],
+      "identical": [
+        "header.brand",
+        "language.en-US",
+        "language.sv-SE",
+        "language.ja-JP"
+      ],
+      "placeholderMismatch": [],
+      "renderedSameAsEnglish": [
+        "lock"
+      ],
+      "unavailable": [],
+      "renderedSamples": 8
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "sha": "3d89ada86d656ccf65387af2a48bdef049342454",
+  "targets": {
+    "sv-SE": {
+      "sourceKeys": 8,
+      "targetKeys": 7,
+      "logicalMessages": 8,
+      "inapplicablePluralKeys": [],
+      "missingLiteralKeys": [
+        "notice.bikes"
+      ],
+      "missing": [
+        "notice.bikes"
+      ],
+      "extraTargetKeys": [],
+      "identical": [],
+      "placeholderMismatch": [],
+      "renderedSameAsEnglish": [
+        "bikes"
+      ],
+      "unavailable": [],
+      "renderedSamples": 9
+    },
+    "ja-JP": {
+      "sourceKeys": 8,
+      "targetKeys": 7,
+      "logicalMessages": 8,
+      "inapplicablePluralKeys": [],
+      "missingLiteralKeys": [
+        "notice.bikes"
+      ],
+      "missing": [
+        "notice.bikes"
+      ],
+      "extraTargetKeys": [],
+      "identical": [],
+      "placeholderMismatch": [],
+      "renderedSameAsEnglish": [
+        "bikes"
+      ],
+      "unavailable": [],
+      "renderedSamples": 9
+    }
+  }
+}

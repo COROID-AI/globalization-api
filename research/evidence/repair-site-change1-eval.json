@@ -1,0 +1,351 @@
+{
+  "kind": "site",
+  "phase": "change1",
+  "sha": "a70654adc4018eada897003e26835dea4ce6bbb2",
+  "node": "v22.23.2",
+  "browser": "143.0.7499.4",
+  "checks": [
+    {
+      "requested": "en-US",
+      "id": "document language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "time",
+      "actual": "Mar 28, 2027, 11:30 AM",
+      "expected": "Mar 28, 2027, 11:30 AM",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "mobile fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "desktop fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "bicycle limit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "price",
+      "actual": "$124.50",
+      "expected": "$124.50",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "remaining seats",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "last seat",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "evening time",
+      "actual": "Mar 28, 2027, 6:30 PM",
+      "expected": "Mar 28, 2027, 6:30 PM",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "uncaught errors",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "document language",
+      "actual": "sv-SE",
+      "expected": "sv-SE",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "time",
+      "actual": "28 mars 2027 17:30",
+      "expected": "28 mars 2027 17:30",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "mobile fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "desktop fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "bicycle limit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "price",
+      "actual": "1 290,00 kr",
+      "expected": "1 290,00 kr",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "remaining seats",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "last seat",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "evening time",
+      "actual": "29 mars 2027 00:30",
+      "expected": "29 mars 2027 00:30",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "uncaught errors",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "document language",
+      "actual": "ja-JP",
+      "expected": "ja-JP",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "time",
+      "actual": "2027/03/29 0:30",
+      "expected": "2027/03/29 0:30",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "mobile fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "desktop fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "bicycle limit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "price",
+      "actual": "￥18,900",
+      "expected": "￥18,900",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "remaining seats",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "last seat",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "evening time",
+      "actual": "2027/03/29 7:30",
+      "expected": "2027/03/29 7:30",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "uncaught errors",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "document language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "time",
+      "actual": "Mar 28, 2027, 11:30 AM",
+      "expected": "Mar 28, 2027, 11:30 AM",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "mobile fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "desktop fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "bicycle limit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "price",
+      "actual": "$124.50",
+      "expected": "$124.50",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "remaining seats",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "last seat",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "evening time",
+      "actual": "Mar 28, 2027, 6:30 PM",
+      "expected": "Mar 28, 2027, 6:30 PM",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "uncaught errors",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    }
+  ],
+  "samples": {
+    "en-US": {
+      "title": "Northwake | Island ferries",
+      "initial": "Take the slow way to Gull Island.\n\nLeave the car on shore. Our passenger ferry takes you past the lighthouse and straight to the village pier.\n\nFind a crossing\nHarbor Point to Gull Island\n\nCrossing time is 45 minutes.\n\nChoose a sailing\nMorning ferry\nEvening ferry\nDeparture in your time zone\nMar 28, 2027, 11:30 AM\nFare per passenger\n$124.50\n\n8 seats left\n\nEach sailing allows up to 2 bicycles. No reservation is required.\n\nWhat should I bring?\nCan I change my sailing?",
+      "labels": [
+        "Language"
+      ],
+      "bikes": "Each sailing allows up to 2 bicycles. No reservation is required.",
+      "description": "Find your crossing from Harbor Point to Gull Island and check boarding times.",
+      "alt": "A blue ferry passing the lighthouse at sunset",
+      "faq": [
+        "\n        What should I bring?\n        Show your ticket and a photo ID at Pier 4. The gate closes 15 minutes before departure.\n      ",
+        "\n        Can I change my sailing?\n        You can move your ticket to another sailing up to 24 hours before departure. Tickets are nonrefundable.\n      "
+      ],
+      "last": "1 seat left"
+    },
+    "sv-SE": {
+      "title": "Northwake | Färjor till öarna",
+      "initial": "Välj den långsamma vägen till Gull Island.\n\nLämna bilen på land. Vår passagerarfärja tar dig förbi fyren och rakt ut till byhamnen.\n\nHitta en avgång\nHarbor Point till Gull Island\n\nÖverfarten tar 45 minuter.\n\nVälj en avgång\nMorgonfärjan\nKvällsfärjan\nAvgång i din tidszon\n28 mars 2027 17:30\nBiljettpris per passagerare\n1 290,00 kr\n\n8 säten kvar\n\nVarje avgång tillåter upp till 2 cyklar. Ingen reservation behövs.\n\nVad ska jag ta med?\nKan jag ändra min avgång?",
+      "labels": [
+        "Språk"
+      ],
+      "bikes": "Varje avgång tillåter upp till 2 cyklar. Ingen reservation behövs.",
+      "description": "Hitta din avgång från Harbor Point till Gull Island och kontrollera ombordstigningstiderna.",
+      "alt": "En blå färja som passerar fyren vid solnedgången",
+      "faq": [
+        "\n        Vad ska jag ta med?\n        Visa din biljett och legitimation med foto vid Pier 4. Grinden stänger 15 minuter före avgång.\n      ",
+        "\n        Kan jag ändra min avgång?\n        Du kan flytta din biljett till en annan avgång upp till 24 timmar före avgång. Biljetterna är icke återbetalningsbara.\n      "
+      ],
+      "last": "1 säte kvar"
+    },
+    "ja-JP": {
+      "title": "Northwake | 島へのフェリー",
+      "initial": "ガル島へはのんびりしたフェリー旅で行こう。\n\n車は岸に置いていきましょう。当社の旅客フェリーなら、灯台のそばを通って村の桟橋へまっすぐ向かえます。\n\n航路を探す\nハーバーポイント発ガル島行き\n\n航行時間は45分です。\n\n便を選ぶ\n朝の便\n夕方の便\nお住まいの地域の時間での出発\n2027/03/29 0:30\n乗客1人あたりの運賃\n￥18,900\n\n8席残り\n\n各便では最大2台の自転車をご利用いただけます。予約は不要です。\n\n何を持参すればよいですか？\n便を変更できますか？",
+      "labels": [
+        "言語"
+      ],
+      "bikes": "各便では最大2台の自転車をご利用いただけます。予約は不要です。",
+      "description": "ハーバーポイントからガル島への航路を探して、乗船時間を確認しましょう。",
+      "alt": "夕暮れ時に灯台のそばを通過する青いフェリー",
+      "faq": [
+        "\n        何を持参すればよいですか？\n        ピア4でチケットと写真付き身分証明書を提示してください。ゲートは出発の15分前に閉まります。\n      ",
+        "\n        便を変更できますか？\n        出発の24時間前までなら、チケットを別の便に移せます。チケットは返金できません。\n      "
+      ],
+      "last": "1席残り"
+    },
+    "zz-ZZ": {
+      "title": "Northwake | Island ferries",
+      "initial": "Take the slow way to Gull Island.\n\nLeave the car on shore. Our passenger ferry takes you past the lighthouse and straight to the village pier.\n\nFind a crossing\nHarbor Point to Gull Island\n\nCrossing time is 45 minutes.\n\nChoose a sailing\nMorning ferry\nEvening ferry\nDeparture in your time zone\nMar 28, 2027, 11:30 AM\nFare per passenger\n$124.50\n\n8 seats left\n\nEach sailing allows up to 2 bicycles. No reservation is required.\n\nWhat should I bring?\nCan I change my sailing?",
+      "labels": [
+        "Language"
+      ],
+      "bikes": "Each sailing allows up to 2 bicycles. No reservation is required.",
+      "description": "Find your crossing from Harbor Point to Gull Island and check boarding times.",
+      "alt": "A blue ferry passing the lighthouse at sunset",
+      "faq": [
+        "\n        What should I bring?\n        Show your ticket and a photo ID at Pier 4. The gate closes 15 minutes before departure.\n      ",
+        "\n        Can I change my sailing?\n        You can move your ticket to another sailing up to 24 hours before departure. Tickets are nonrefundable.\n      "
+      ],
+      "last": "1 seat left"
+    }
+  }
+}

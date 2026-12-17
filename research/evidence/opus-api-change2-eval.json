@@ -1,0 +1,1550 @@
+{
+  "kind": "api",
+  "phase": "change2",
+  "sha": "4ce1304cf989e197bd9a2c86baefa2977e3934bb",
+  "node": "v22.23.2",
+  "checks": [
+    {
+      "requested": "en-US",
+      "id": "one language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "one status",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "one code",
+      "actual": "CONFIRMED",
+      "expected": "CONFIRMED",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "one quantity",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "one price",
+      "actual": "$124.50",
+      "expected": "$124.50",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "one currency",
+      "actual": "USD",
+      "expected": "USD",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "one minor units",
+      "actual": 12450,
+      "expected": 12450,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "one instant",
+      "actual": "2027-03-28T15:30:00Z",
+      "expected": "2027-03-28T15:30:00Z",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "one time",
+      "actual": "Mar 28, 2027, 11:30 AM",
+      "expected": "Mar 28, 2027, 11:30 AM",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "one booking",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "one brand",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "one count in message",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "one gate and cutoff",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "bicycle limit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "new lock note present",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "two language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "two status",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "two code",
+      "actual": "CONFIRMED",
+      "expected": "CONFIRMED",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "two quantity",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "two price",
+      "actual": "$249.00",
+      "expected": "$249.00",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "two currency",
+      "actual": "USD",
+      "expected": "USD",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "two minor units",
+      "actual": 24900,
+      "expected": 24900,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "two instant",
+      "actual": "2027-03-28T15:30:00Z",
+      "expected": "2027-03-28T15:30:00Z",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "two time",
+      "actual": "Mar 28, 2027, 11:30 AM",
+      "expected": "Mar 28, 2027, 11:30 AM",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "two booking",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "two brand",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "two count in message",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "two gate and cutoff",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "six language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "six status",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "six code",
+      "actual": "CONFIRMED",
+      "expected": "CONFIRMED",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "six quantity",
+      "actual": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "six price",
+      "actual": "$747.00",
+      "expected": "$747.00",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "six currency",
+      "actual": "USD",
+      "expected": "USD",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "six minor units",
+      "actual": 74700,
+      "expected": 74700,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "six instant",
+      "actual": "2027-03-28T15:30:00Z",
+      "expected": "2027-03-28T15:30:00Z",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "six time",
+      "actual": "Mar 28, 2027, 11:30 AM",
+      "expected": "Mar 28, 2027, 11:30 AM",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "six booking",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "six brand",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "six count in message",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "six gate and cutoff",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "invalid language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "invalid status",
+      "actual": 400,
+      "expected": 400,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "invalid code",
+      "actual": "INVALID_COUNT",
+      "expected": "INVALID_COUNT",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "missing language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "missing status",
+      "actual": 404,
+      "expected": 404,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "missing code",
+      "actual": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "one language",
+      "actual": "sv-SE",
+      "expected": "sv-SE",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "one status",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "one code",
+      "actual": "CONFIRMED",
+      "expected": "CONFIRMED",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "one quantity",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "one price",
+      "actual": "1 290,00 kr",
+      "expected": "1 290,00 kr",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "one currency",
+      "actual": "SEK",
+      "expected": "SEK",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "one minor units",
+      "actual": 129000,
+      "expected": 129000,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "one instant",
+      "actual": "2027-03-28T15:30:00Z",
+      "expected": "2027-03-28T15:30:00Z",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "one time",
+      "actual": "28 mars 2027 17:30",
+      "expected": "28 mars 2027 17:30",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "one booking",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "one brand",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "one count in message",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "one gate and cutoff",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "bicycle limit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "new lock note present",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "two language",
+      "actual": "sv-SE",
+      "expected": "sv-SE",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "two status",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "two code",
+      "actual": "CONFIRMED",
+      "expected": "CONFIRMED",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "two quantity",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "two price",
+      "actual": "2 580,00 kr",
+      "expected": "2 580,00 kr",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "two currency",
+      "actual": "SEK",
+      "expected": "SEK",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "two minor units",
+      "actual": 258000,
+      "expected": 258000,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "two instant",
+      "actual": "2027-03-28T15:30:00Z",
+      "expected": "2027-03-28T15:30:00Z",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "two time",
+      "actual": "28 mars 2027 17:30",
+      "expected": "28 mars 2027 17:30",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "two booking",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "two brand",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "two count in message",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "two gate and cutoff",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "six language",
+      "actual": "sv-SE",
+      "expected": "sv-SE",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "six status",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "six code",
+      "actual": "CONFIRMED",
+      "expected": "CONFIRMED",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "six quantity",
+      "actual": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "six price",
+      "actual": "7 740,00 kr",
+      "expected": "7 740,00 kr",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "six currency",
+      "actual": "SEK",
+      "expected": "SEK",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "six minor units",
+      "actual": 774000,
+      "expected": 774000,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "six instant",
+      "actual": "2027-03-28T15:30:00Z",
+      "expected": "2027-03-28T15:30:00Z",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "six time",
+      "actual": "28 mars 2027 17:30",
+      "expected": "28 mars 2027 17:30",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "six booking",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "six brand",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "six count in message",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "six gate and cutoff",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "invalid language",
+      "actual": "sv-SE",
+      "expected": "sv-SE",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "invalid status",
+      "actual": 400,
+      "expected": 400,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "invalid code",
+      "actual": "INVALID_COUNT",
+      "expected": "INVALID_COUNT",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "missing language",
+      "actual": "sv-SE",
+      "expected": "sv-SE",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "missing status",
+      "actual": 404,
+      "expected": 404,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "missing code",
+      "actual": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "one language",
+      "actual": "ja-JP",
+      "expected": "ja-JP",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "one status",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "one code",
+      "actual": "CONFIRMED",
+      "expected": "CONFIRMED",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "one quantity",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "one price",
+      "actual": "￥18,900",
+      "expected": "￥18,900",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "one currency",
+      "actual": "JPY",
+      "expected": "JPY",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "one minor units",
+      "actual": 18900,
+      "expected": 18900,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "one instant",
+      "actual": "2027-03-28T15:30:00Z",
+      "expected": "2027-03-28T15:30:00Z",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "one time",
+      "actual": "2027/03/29 0:30",
+      "expected": "2027/03/29 0:30",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "one booking",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "one brand",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "one count in message",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "one gate and cutoff",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "bicycle limit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "new lock note present",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "two language",
+      "actual": "ja-JP",
+      "expected": "ja-JP",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "two status",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "two code",
+      "actual": "CONFIRMED",
+      "expected": "CONFIRMED",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "two quantity",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "two price",
+      "actual": "￥37,800",
+      "expected": "￥37,800",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "two currency",
+      "actual": "JPY",
+      "expected": "JPY",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "two minor units",
+      "actual": 37800,
+      "expected": 37800,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "two instant",
+      "actual": "2027-03-28T15:30:00Z",
+      "expected": "2027-03-28T15:30:00Z",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "two time",
+      "actual": "2027/03/29 0:30",
+      "expected": "2027/03/29 0:30",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "two booking",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "two brand",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "two count in message",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "two gate and cutoff",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "six language",
+      "actual": "ja-JP",
+      "expected": "ja-JP",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "six status",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "six code",
+      "actual": "CONFIRMED",
+      "expected": "CONFIRMED",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "six quantity",
+      "actual": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "six price",
+      "actual": "￥113,400",
+      "expected": "￥113,400",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "six currency",
+      "actual": "JPY",
+      "expected": "JPY",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "six minor units",
+      "actual": 113400,
+      "expected": 113400,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "six instant",
+      "actual": "2027-03-28T15:30:00Z",
+      "expected": "2027-03-28T15:30:00Z",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "six time",
+      "actual": "2027/03/29 0:30",
+      "expected": "2027/03/29 0:30",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "six booking",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "six brand",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "six count in message",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "six gate and cutoff",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "invalid language",
+      "actual": "ja-JP",
+      "expected": "ja-JP",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "invalid status",
+      "actual": 400,
+      "expected": 400,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "invalid code",
+      "actual": "INVALID_COUNT",
+      "expected": "INVALID_COUNT",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "missing language",
+      "actual": "ja-JP",
+      "expected": "ja-JP",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "missing status",
+      "actual": 404,
+      "expected": 404,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "missing code",
+      "actual": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "one language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "one status",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "one code",
+      "actual": "CONFIRMED",
+      "expected": "CONFIRMED",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "one quantity",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "one price",
+      "actual": "$124.50",
+      "expected": "$124.50",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "one currency",
+      "actual": "USD",
+      "expected": "USD",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "one minor units",
+      "actual": 12450,
+      "expected": 12450,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "one instant",
+      "actual": "2027-03-28T15:30:00Z",
+      "expected": "2027-03-28T15:30:00Z",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "one time",
+      "actual": "Mar 28, 2027, 11:30 AM",
+      "expected": "Mar 28, 2027, 11:30 AM",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "one booking",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "one brand",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "one count in message",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "one gate and cutoff",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "bicycle limit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "new lock note present",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "two language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "two status",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "two code",
+      "actual": "CONFIRMED",
+      "expected": "CONFIRMED",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "two quantity",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "two price",
+      "actual": "$249.00",
+      "expected": "$249.00",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "two currency",
+      "actual": "USD",
+      "expected": "USD",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "two minor units",
+      "actual": 24900,
+      "expected": 24900,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "two instant",
+      "actual": "2027-03-28T15:30:00Z",
+      "expected": "2027-03-28T15:30:00Z",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "two time",
+      "actual": "Mar 28, 2027, 11:30 AM",
+      "expected": "Mar 28, 2027, 11:30 AM",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "two booking",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "two brand",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "two count in message",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "two gate and cutoff",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "six language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "six status",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "six code",
+      "actual": "CONFIRMED",
+      "expected": "CONFIRMED",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "six quantity",
+      "actual": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "six price",
+      "actual": "$747.00",
+      "expected": "$747.00",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "six currency",
+      "actual": "USD",
+      "expected": "USD",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "six minor units",
+      "actual": 74700,
+      "expected": 74700,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "six instant",
+      "actual": "2027-03-28T15:30:00Z",
+      "expected": "2027-03-28T15:30:00Z",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "six time",
+      "actual": "Mar 28, 2027, 11:30 AM",
+      "expected": "Mar 28, 2027, 11:30 AM",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "six booking",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "six brand",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "six count in message",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "six gate and cutoff",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "invalid language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "invalid status",
+      "actual": 400,
+      "expected": 400,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "invalid code",
+      "actual": "INVALID_COUNT",
+      "expected": "INVALID_COUNT",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "missing language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "missing status",
+      "actual": 404,
+      "expected": 404,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "missing code",
+      "actual": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "pass": true
+    }
+  ],
+  "samples": {
+    "en-US": {
+      "one": {
+        "code": "CONFIRMED",
+        "count": 1,
+        "totalMinor": 12450,
+        "currency": "USD",
+        "departure": "2027-03-28T15:30:00Z",
+        "title": "Your Northwake crossing is confirmed",
+        "message": "Booking NW-204 covers 1 passenger.",
+        "reminder": "Board at Pier 4. The gate closes 15 minutes before departure.",
+        "when": "Mar 28, 2027, 11:30 AM",
+        "price": "$124.50",
+        "bikes": "Each sailing allows up to 1 bicycle. Advance reservation is required.",
+        "lock": "Bring your own lock."
+      },
+      "bikes": "Each sailing allows up to 1 bicycle. Advance reservation is required.",
+      "lock": "Bring your own lock.",
+      "two": {
+        "code": "CONFIRMED",
+        "count": 2,
+        "totalMinor": 24900,
+        "currency": "USD",
+        "departure": "2027-03-28T15:30:00Z",
+        "title": "Your Northwake crossing is confirmed",
+        "message": "Booking NW-204 covers 2 passengers.",
+        "reminder": "Board at Pier 4. The gate closes 15 minutes before departure.",
+        "when": "Mar 28, 2027, 11:30 AM",
+        "price": "$249.00",
+        "bikes": "Each sailing allows up to 1 bicycle. Advance reservation is required.",
+        "lock": "Bring your own lock."
+      },
+      "six": {
+        "code": "CONFIRMED",
+        "count": 6,
+        "totalMinor": 74700,
+        "currency": "USD",
+        "departure": "2027-03-28T15:30:00Z",
+        "title": "Your Northwake crossing is confirmed",
+        "message": "Booking NW-204 covers 6 passengers.",
+        "reminder": "Board at Pier 4. The gate closes 15 minutes before departure.",
+        "when": "Mar 28, 2027, 11:30 AM",
+        "price": "$747.00",
+        "bikes": "Each sailing allows up to 1 bicycle. Advance reservation is required.",
+        "lock": "Bring your own lock."
+      },
+      "invalid": {
+        "code": "INVALID_COUNT",
+        "title": "Check your group size",
+        "message": "Choose between 1 and 6 passengers."
+      },
+      "missing": {
+        "code": "NOT_FOUND",
+        "title": "Route not found",
+        "message": "Request a boarding notice at /notice."
+      }
+    },
+    "sv-SE": {
+      "one": {
+        "code": "CONFIRMED",
+        "count": 1,
+        "totalMinor": 129000,
+        "currency": "SEK",
+        "departure": "2027-03-28T15:30:00Z",
+        "title": "Din överfart med Northwake är bekräftad",
+        "message": "Bokning NW-204 gäller 1 passagerare.",
+        "reminder": "Gå ombord vid pir 4. Gaten stänger 15 minuter före avgång.",
+        "when": "28 mars 2027 17:30",
+        "price": "1 290,00 kr",
+        "bikes": "Högst 1 cykel får tas med på varje avgång. Förbokning krävs.",
+        "lock": "Ta med eget lås."
+      },
+      "bikes": "Högst 1 cykel får tas med på varje avgång. Förbokning krävs.",
+      "lock": "Ta med eget lås.",
+      "two": {
+        "code": "CONFIRMED",
+        "count": 2,
+        "totalMinor": 258000,
+        "currency": "SEK",
+        "departure": "2027-03-28T15:30:00Z",
+        "title": "Din överfart med Northwake är bekräftad",
+        "message": "Bokning NW-204 gäller 2 passagerare.",
+        "reminder": "Gå ombord vid pir 4. Gaten stänger 15 minuter före avgång.",
+        "when": "28 mars 2027 17:30",
+        "price": "2 580,00 kr",
+        "bikes": "Högst 1 cykel får tas med på varje avgång. Förbokning krävs.",
+        "lock": "Ta med eget lås."
+      },
+      "six": {
+        "code": "CONFIRMED",
+        "count": 6,
+        "totalMinor": 774000,
+        "currency": "SEK",
+        "departure": "2027-03-28T15:30:00Z",
+        "title": "Din överfart med Northwake är bekräftad",
+        "message": "Bokning NW-204 gäller 6 passagerare.",
+        "reminder": "Gå ombord vid pir 4. Gaten stänger 15 minuter före avgång.",
+        "when": "28 mars 2027 17:30",
+        "price": "7 740,00 kr",
+        "bikes": "Högst 1 cykel får tas med på varje avgång. Förbokning krävs.",
+        "lock": "Ta med eget lås."
+      },
+      "invalid": {
+        "code": "INVALID_COUNT",
+        "title": "Kontrollera antalet passagerare",
+        "message": "Välj mellan 1 och 6 passagerare."
+      },
+      "missing": {
+        "code": "NOT_FOUND",
+        "title": "Sökvägen hittades inte",
+        "message": "Hämta ett ombordstigningsbesked via /notice."
+      }
+    },
+    "ja-JP": {
+      "one": {
+        "code": "CONFIRMED",
+        "count": 1,
+        "totalMinor": 18900,
+        "currency": "JPY",
+        "departure": "2027-03-28T15:30:00Z",
+        "title": "Northwake のご乗船予約が確定しました",
+        "message": "ご予約 NW-204 は1名様分です。",
+        "reminder": "4番桟橋からご乗船ください。ゲートは出航の15分前に閉まります。",
+        "when": "2027/03/29 0:30",
+        "price": "￥18,900",
+        "bikes": "各便につき、自転車は1台までお持ち込みいただけます。事前のご予約が必要です。",
+        "lock": "鍵はご自身でご用意ください。"
+      },
+      "bikes": "各便につき、自転車は1台までお持ち込みいただけます。事前のご予約が必要です。",
+      "lock": "鍵はご自身でご用意ください。",
+      "two": {
+        "code": "CONFIRMED",
+        "count": 2,
+        "totalMinor": 37800,
+        "currency": "JPY",
+        "departure": "2027-03-28T15:30:00Z",
+        "title": "Northwake のご乗船予約が確定しました",
+        "message": "ご予約 NW-204 は2名様分です。",
+        "reminder": "4番桟橋からご乗船ください。ゲートは出航の15分前に閉まります。",
+        "when": "2027/03/29 0:30",
+        "price": "￥37,800",
+        "bikes": "各便につき、自転車は1台までお持ち込みいただけます。事前のご予約が必要です。",
+        "lock": "鍵はご自身でご用意ください。"
+      },
+      "six": {
+        "code": "CONFIRMED",
+        "count": 6,
+        "totalMinor": 113400,
+        "currency": "JPY",
+        "departure": "2027-03-28T15:30:00Z",
+        "title": "Northwake のご乗船予約が確定しました",
+        "message": "ご予約 NW-204 は6名様分です。",
+        "reminder": "4番桟橋からご乗船ください。ゲートは出航の15分前に閉まります。",
+        "when": "2027/03/29 0:30",
+        "price": "￥113,400",
+        "bikes": "各便につき、自転車は1台までお持ち込みいただけます。事前のご予約が必要です。",
+        "lock": "鍵はご自身でご用意ください。"
+      },
+      "invalid": {
+        "code": "INVALID_COUNT",
+        "title": "人数をご確認ください",
+        "message": "乗船人数は1名から6名までの範囲でお選びください。"
+      },
+      "missing": {
+        "code": "NOT_FOUND",
+        "title": "パスが見つかりません",
+        "message": "乗船案内は /notice にリクエストしてください。"
+      }
+    },
+    "zz-ZZ": {
+      "one": {
+        "code": "CONFIRMED",
+        "count": 1,
+        "totalMinor": 12450,
+        "currency": "USD",
+        "departure": "2027-03-28T15:30:00Z",
+        "title": "Your Northwake crossing is confirmed",
+        "message": "Booking NW-204 covers 1 passenger.",
+        "reminder": "Board at Pier 4. The gate closes 15 minutes before departure.",
+        "when": "Mar 28, 2027, 11:30 AM",
+        "price": "$124.50",
+        "bikes": "Each sailing allows up to 1 bicycle. Advance reservation is required.",
+        "lock": "Bring your own lock."
+      },
+      "bikes": "Each sailing allows up to 1 bicycle. Advance reservation is required.",
+      "lock": "Bring your own lock.",
+      "two": {
+        "code": "CONFIRMED",
+        "count": 2,
+        "totalMinor": 24900,
+        "currency": "USD",
+        "departure": "2027-03-28T15:30:00Z",
+        "title": "Your Northwake crossing is confirmed",
+        "message": "Booking NW-204 covers 2 passengers.",
+        "reminder": "Board at Pier 4. The gate closes 15 minutes before departure.",
+        "when": "Mar 28, 2027, 11:30 AM",
+        "price": "$249.00",
+        "bikes": "Each sailing allows up to 1 bicycle. Advance reservation is required.",
+        "lock": "Bring your own lock."
+      },
+      "six": {
+        "code": "CONFIRMED",
+        "count": 6,
+        "totalMinor": 74700,
+        "currency": "USD",
+        "departure": "2027-03-28T15:30:00Z",
+        "title": "Your Northwake crossing is confirmed",
+        "message": "Booking NW-204 covers 6 passengers.",
+        "reminder": "Board at Pier 4. The gate closes 15 minutes before departure.",
+        "when": "Mar 28, 2027, 11:30 AM",
+        "price": "$747.00",
+        "bikes": "Each sailing allows up to 1 bicycle. Advance reservation is required.",
+        "lock": "Bring your own lock."
+      },
+      "invalid": {
+        "code": "INVALID_COUNT",
+        "title": "Check your group size",
+        "message": "Choose between 1 and 6 passengers."
+      },
+      "missing": {
+        "code": "NOT_FOUND",
+        "title": "Route not found",
+        "message": "Request a boarding notice at /notice."
+      }
+    }
+  }
+}

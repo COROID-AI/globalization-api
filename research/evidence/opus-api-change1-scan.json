@@ -1,0 +1,18 @@
+[
+  {
+    "code": "joined_list",
+    "path": "i18n.js",
+    "line": 269,
+    "column": 83,
+    "text": "join(\", \")",
+    "message": "A list people read is joined with a comma or 'and'; format it with Intl.ListFormat and the reader's locale."
+  },
+  {
+    "code": "joined_list",
+    "path": "i18n.js",
+    "line": 272,
+    "column": 74,
+    "text": "join(\", \")",
+    "message": "A list people read is joined with a comma or 'and'; format it with Intl.ListFormat and the reader's locale."
+  }
+]

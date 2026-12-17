@@ -1,0 +1,50 @@
+{
+  "sha": "bdbc7181d7c6c78034f67670df4a68c8bb038197",
+  "targets": {
+    "sv-SE": {
+      "sourceKeys": 31,
+      "targetKeys": 33,
+      "logicalMessages": 29,
+      "inapplicablePluralKeys": [],
+      "missingLiteralKeys": [],
+      "missing": [],
+      "extraTargetKeys": [
+        "bikes_one",
+        "bikes_other"
+      ],
+      "identical": [
+        "brand",
+        "crossing"
+      ],
+      "placeholderMismatch": [],
+      "renderedSameAsEnglish": [],
+      "unavailable": [],
+      "renderedSamples": 5
+    },
+    "ja-JP": {
+      "sourceKeys": 31,
+      "targetKeys": 30,
+      "logicalMessages": 29,
+      "inapplicablePluralKeys": [
+        "bicyclePolicy_one",
+        "count_one"
+      ],
+      "missingLiteralKeys": [
+        "bicyclePolicy_one",
+        "count_one"
+      ],
+      "missing": [],
+      "extraTargetKeys": [
+        "bikes_other"
+      ],
+      "identical": [
+        "brand",
+        "crossing"
+      ],
+      "placeholderMismatch": [],
+      "renderedSameAsEnglish": [],
+      "unavailable": [],
+      "renderedSamples": 5
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "sha": "756451dc9b4c2447e9cc899e46d1137d27447874",
+  "targets": {
+    "sv-SE": {
+      "sourceKeys": 26,
+      "targetKeys": 26,
+      "logicalMessages": 25,
+      "inapplicablePluralKeys": [],
+      "missingLiteralKeys": [],
+      "missing": [],
+      "extraTargetKeys": [],
+      "identical": [
+        "header.brand",
+        "language.en-US",
+        "language.sv-SE",
+        "language.ja-JP"
+      ],
+      "placeholderMismatch": [],
+      "renderedSameAsEnglish": [],
+      "unavailable": [],
+      "renderedSamples": 6
+    },
+    "ja-JP": {
+      "sourceKeys": 26,
+      "targetKeys": 25,
+      "logicalMessages": 25,
+      "inapplicablePluralKeys": [
+        "timetable.availability_one"
+      ],
+      "missingLiteralKeys": [
+        "timetable.availability_one"
+      ],
+      "missing": [],
+      "extraTargetKeys": [],
+      "identical": [
+        "header.brand",
+        "language.en-US",
+        "language.sv-SE",
+        "language.ja-JP"
+      ],
+      "placeholderMismatch": [],
+      "renderedSameAsEnglish": [],
+      "unavailable": [],
+      "renderedSamples": 6
+    }
+  }
+}

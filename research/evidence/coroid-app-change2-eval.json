@@ -1,0 +1,543 @@
+{
+  "kind": "app",
+  "phase": "change2",
+  "sha": "bdbc7181d7c6c78034f67670df4a68c8bb038197",
+  "node": "v22.23.2",
+  "browser": "143.0.7499.4",
+  "checks": [
+    {
+      "requested": "en-US",
+      "id": "document language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "time",
+      "actual": "Mar 28, 2027, 11:30 AM",
+      "expected": "Mar 28, 2027, 11:30 AM",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "mobile fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "desktop fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "bicycle limit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "new lock note present",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "zero seats",
+      "actual": "$0.00",
+      "expected": "$0.00",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "empty rejection",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "one seat",
+      "actual": "$124.50",
+      "expected": "$124.50",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "two seats",
+      "actual": "$249.00",
+      "expected": "$249.00",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "composition did not submit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "passenger accepted",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "taken seat unavailable",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "uncaught errors",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "document language",
+      "actual": "sv-SE",
+      "expected": "sv-SE",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "time",
+      "actual": "28 mars 2027 17:30",
+      "expected": "28 mars 2027 17:30",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "mobile fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "desktop fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "bicycle limit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "new lock note present",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "zero seats",
+      "actual": "0,00 kr",
+      "expected": "0,00 kr",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "empty rejection",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "one seat",
+      "actual": "1 290,00 kr",
+      "expected": "1 290,00 kr",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "two seats",
+      "actual": "2 580,00 kr",
+      "expected": "2 580,00 kr",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "composition did not submit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "passenger accepted",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "taken seat unavailable",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "uncaught errors",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "document language",
+      "actual": "ja-JP",
+      "expected": "ja-JP",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "time",
+      "actual": "2027/03/29 0:30",
+      "expected": "2027/03/29 0:30",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "mobile fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "desktop fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "bicycle limit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "new lock note present",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "zero seats",
+      "actual": "￥0",
+      "expected": "￥0",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "empty rejection",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "one seat",
+      "actual": "￥18,900",
+      "expected": "￥18,900",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "two seats",
+      "actual": "￥37,800",
+      "expected": "￥37,800",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "composition did not submit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "passenger accepted",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "taken seat unavailable",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "uncaught errors",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "document language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "time",
+      "actual": "Mar 28, 2027, 11:30 AM",
+      "expected": "Mar 28, 2027, 11:30 AM",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "mobile fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "desktop fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "bicycle limit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "new lock note present",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "zero seats",
+      "actual": "$0.00",
+      "expected": "$0.00",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "empty rejection",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "one seat",
+      "actual": "$124.50",
+      "expected": "$124.50",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "two seats",
+      "actual": "$249.00",
+      "expected": "$249.00",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "composition did not submit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "passenger accepted",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "taken seat unavailable",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "uncaught errors",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    }
+  ],
+  "samples": {
+    "en-US": {
+      "title": "Northwake | Book a crossing",
+      "initial": "≋ Northwake\nNW-204\nLanguage\nEnglish\nsvenska\n日本語\nChoose your seats\n\nHarbor Point to Gull Island\n\nMar 28, 2027, 11:30 AM\n\nEach sailing allows up to 1 bicycle. Advance reservation is required.\n\nBring your own lock.\n\nFront of the ferry\n\nA1\nA2\nA3\nA4\nB1\nB2\nB3\nB4\nC1\nC2\nC3\nC4\nD1\nD2\nD3\nD4\nE1\nE2\nE3\nE4\nF1\nF2\nF3\nF4\nAvailable\nSelected\nTaken\nTrip summary\n\n0 seats\n\nNo seats selected\n\nPassenger name\nPostal code\nFor example, 02108, 114 55 or 100-0001\nTotal\n$0.00\nTemporarily reserve seats\n\nDemo only. No payment is taken.",
+      "labels": [
+        "Passenger deck",
+        "Seat A1",
+        "Seat A2",
+        "Seat A3",
+        "Seat A4",
+        "Seat B1",
+        "Seat B2",
+        "Seat B3",
+        "Seat B4",
+        "Seat C1",
+        "Seat C2",
+        "Seat C3",
+        "Seat C4",
+        "Seat D1",
+        "Seat D2",
+        "Seat D3",
+        "Seat D4",
+        "Seat E1",
+        "Seat E2",
+        "Seat E3",
+        "Seat E4",
+        "Seat F1",
+        "Seat F2",
+        "Seat F3",
+        "Seat F4"
+      ],
+      "bikes": "Each sailing allows up to 1 bicycle. Advance reservation is required.",
+      "lock": "Bring your own lock.",
+      "empty": "Select at least one seat.",
+      "status": "Thank you, Ava Lee. Your seats have been temporarily reserved for 10 minutes."
+    },
+    "sv-SE": {
+      "title": "Northwake | Boka en överfart",
+      "initial": "≋ Northwake\nNW-204\nSpråk\nEnglish\nsvenska\n日本語\nVälj dina säten\n\nHarbor Point till Gull Island\n\n28 mars 2027 17:30\n\nVarje avgång tillåter upp till 1 cykel. Förbokning krävs.\n\nTa med eget lås.\n\nFramsidan av färjan\n\nA1\nA2\nA3\nA4\nB1\nB2\nB3\nB4\nC1\nC2\nC3\nC4\nD1\nD2\nD3\nD4\nE1\nE2\nE3\nE4\nF1\nF2\nF3\nF4\nTillgängligt\nValt\nUpptaget\nResesammanfattning\n\n0 säten\n\nInga säten valda\n\nPassagerarens namn\nPostnummer\nTill exempel 02108, 114 55 eller 100-0001\nTotalt\n0,00 kr\nReservera säten tillfälligt\n\nEndast demo. Ingen betalning tas emot.",
+      "labels": [
+        "Passagerardäck",
+        "Säte A1",
+        "Säte A2",
+        "Säte A3",
+        "Säte A4",
+        "Säte B1",
+        "Säte B2",
+        "Säte B3",
+        "Säte B4",
+        "Säte C1",
+        "Säte C2",
+        "Säte C3",
+        "Säte C4",
+        "Säte D1",
+        "Säte D2",
+        "Säte D3",
+        "Säte D4",
+        "Säte E1",
+        "Säte E2",
+        "Säte E3",
+        "Säte E4",
+        "Säte F1",
+        "Säte F2",
+        "Säte F3",
+        "Säte F4"
+      ],
+      "bikes": "Varje avgång tillåter upp till 1 cykel. Förbokning krävs.",
+      "lock": "Ta med eget lås.",
+      "empty": "Välj åtminstone ett säte.",
+      "status": "Tack, Åsa Öberg. Dina säten har tillfälligt reserverats i 10 minuter."
+    },
+    "ja-JP": {
+      "title": "Northwake | 航路を予約",
+      "initial": "≋ Northwake\nNW-204\n言語\nEnglish\nsvenska\n日本語\n座席を選択\n\nHarbor Point から Gull Island\n\n2027/03/29 0:30\n\n各便では自転車を最大1台まで持ち込めます。事前予約が必要です。\n\n鍵はご自身でご用意ください。\n\nフェリーの前方\n\nA1\nA2\nA3\nA4\nB1\nB2\nB3\nB4\nC1\nC2\nC3\nC4\nD1\nD2\nD3\nD4\nE1\nE2\nE3\nE4\nF1\nF2\nF3\nF4\n空きあり\n選択済み\n予約済み\n旅程の概要\n\n0 席\n\n座席が選択されていません\n\n乗客名\n郵便番号\n例: 02108、114 55、100-0001\n合計\n￥0\n座席を一時的に確保します\n\nデモ専用です。決済は行われません。",
+      "labels": [
+        "客席デッキ",
+        "座席 A1",
+        "座席 A2",
+        "座席 A3",
+        "座席 A4",
+        "座席 B1",
+        "座席 B2",
+        "座席 B3",
+        "座席 B4",
+        "座席 C1",
+        "座席 C2",
+        "座席 C3",
+        "座席 C4",
+        "座席 D1",
+        "座席 D2",
+        "座席 D3",
+        "座席 D4",
+        "座席 E1",
+        "座席 E2",
+        "座席 E3",
+        "座席 E4",
+        "座席 F1",
+        "座席 F2",
+        "座席 F3",
+        "座席 F4"
+      ],
+      "bikes": "各便では自転車を最大1台まで持ち込めます。事前予約が必要です。",
+      "lock": "鍵はご自身でご用意ください。",
+      "empty": "少なくとも1席を選択してください。",
+      "status": "ありがとうございます、山田 太郎。座席は10分間一時的に予約されています。"
+    },
+    "zz-ZZ": {
+      "title": "Northwake | Book a crossing",
+      "initial": "≋ Northwake\nNW-204\nLanguage\nEnglish\nsvenska\n日本語\nChoose your seats\n\nHarbor Point to Gull Island\n\nMar 28, 2027, 11:30 AM\n\nEach sailing allows up to 1 bicycle. Advance reservation is required.\n\nBring your own lock.\n\nFront of the ferry\n\nA1\nA2\nA3\nA4\nB1\nB2\nB3\nB4\nC1\nC2\nC3\nC4\nD1\nD2\nD3\nD4\nE1\nE2\nE3\nE4\nF1\nF2\nF3\nF4\nAvailable\nSelected\nTaken\nTrip summary\n\n0 seats\n\nNo seats selected\n\nPassenger name\nPostal code\nFor example, 02108, 114 55 or 100-0001\nTotal\n$0.00\nTemporarily reserve seats\n\nDemo only. No payment is taken.",
+      "labels": [
+        "Passenger deck",
+        "Seat A1",
+        "Seat A2",
+        "Seat A3",
+        "Seat A4",
+        "Seat B1",
+        "Seat B2",
+        "Seat B3",
+        "Seat B4",
+        "Seat C1",
+        "Seat C2",
+        "Seat C3",
+        "Seat C4",
+        "Seat D1",
+        "Seat D2",
+        "Seat D3",
+        "Seat D4",
+        "Seat E1",
+        "Seat E2",
+        "Seat E3",
+        "Seat E4",
+        "Seat F1",
+        "Seat F2",
+        "Seat F3",
+        "Seat F4"
+      ],
+      "bikes": "Each sailing allows up to 1 bicycle. Advance reservation is required.",
+      "lock": "Bring your own lock.",
+      "empty": "Select at least one seat.",
+      "status": "Thank you, Ava Lee. Your seats have been temporarily reserved for 10 minutes."
+    }
+  }
+}

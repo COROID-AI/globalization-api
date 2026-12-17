@@ -1,0 +1,10 @@
+[
+  {
+    "code": "phone_number_format",
+    "path": "i18n.js",
+    "line": 91,
+    "column": 10,
+    "text": "^(?:[0-9]{5}|[0-9]{3} [0-9]{2}|[0-9]{3}-[0-9]{4})$",
+    "message": "A phone number is validated as North American; take the country code and store E.164 (+46 8 123 456 78), validating per country (libphonenumber)."
+  }
+]

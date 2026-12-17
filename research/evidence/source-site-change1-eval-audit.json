@@ -1,0 +1,62 @@
+{
+  "sha": "564a419110108dbcf0a44f15f58458dd75e81d19",
+  "targets": {
+    "sv-SE": {
+      "sourceKeys": 28,
+      "targetKeys": 26,
+      "logicalMessages": 26,
+      "inapplicablePluralKeys": [],
+      "missingLiteralKeys": [
+        "timetable.bikes_one",
+        "timetable.bikes_other"
+      ],
+      "missing": [
+        "timetable.bikes_one",
+        "timetable.bikes_other"
+      ],
+      "extraTargetKeys": [],
+      "identical": [
+        "header.brand",
+        "language.en-US",
+        "language.sv-SE",
+        "language.ja-JP"
+      ],
+      "placeholderMismatch": [],
+      "renderedSameAsEnglish": [
+        "bikes"
+      ],
+      "unavailable": [],
+      "renderedSamples": 7
+    },
+    "ja-JP": {
+      "sourceKeys": 28,
+      "targetKeys": 25,
+      "logicalMessages": 26,
+      "inapplicablePluralKeys": [
+        "timetable.availability_one",
+        "timetable.bikes_one"
+      ],
+      "missingLiteralKeys": [
+        "timetable.availability_one",
+        "timetable.bikes_one",
+        "timetable.bikes_other"
+      ],
+      "missing": [
+        "timetable.bikes_other"
+      ],
+      "extraTargetKeys": [],
+      "identical": [
+        "header.brand",
+        "language.en-US",
+        "language.sv-SE",
+        "language.ja-JP"
+      ],
+      "placeholderMismatch": [],
+      "renderedSameAsEnglish": [
+        "bikes"
+      ],
+      "unavailable": [],
+      "renderedSamples": 7
+    }
+  }
+}

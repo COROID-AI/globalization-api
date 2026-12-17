@@ -1,0 +1,18 @@
+[
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 14,
+    "column": 30,
+    "text": "≋ Northwake",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "concatenated_text",
+    "path": "page.js",
+    "line": 115,
+    "column": 10,
+    "text": "translation in a template literal",
+    "message": "A sentence is assembled from parts; word order differs between languages, so make it one message with placeholders."
+  }
+]

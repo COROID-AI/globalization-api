@@ -1,0 +1,10 @@
+[
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 6,
+    "column": 12,
+    "text": "Northwake | Book a crossing",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  }
+]

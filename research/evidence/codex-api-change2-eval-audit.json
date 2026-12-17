@@ -4,7 +4,11 @@
     "sv-SE": {
       "sourceKeys": 9,
       "targetKeys": 9,
+      "logicalMessages": 9,
+      "inapplicablePluralKeys": [],
+      "missingLiteralKeys": [],
       "missing": [],
+      "extraTargetKeys": [],
       "identical": [],
       "placeholderMismatch": [],
       "renderedSameAsEnglish": [],
@@ -14,7 +18,11 @@
     "ja-JP": {
       "sourceKeys": 9,
       "targetKeys": 9,
+      "logicalMessages": 9,
+      "inapplicablePluralKeys": [],
+      "missingLiteralKeys": [],
       "missing": [],
+      "extraTargetKeys": [],
       "identical": [],
       "placeholderMismatch": [],
       "renderedSameAsEnglish": [],

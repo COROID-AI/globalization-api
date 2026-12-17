@@ -1,0 +1,852 @@
+{
+  "coroid": {
+    "site": {
+      "launch": {
+        "sent": "2026-12-17T13:01:55.683Z",
+        "discovered": 15,
+        "firstCommit": "67981f1d6afcb8199ced29f118de5fdd387d2313",
+        "firstCommitAt": "2026-12-17T13:16:17Z",
+        "attempts": 2,
+        "prOpened": "2026-12-17T13:47:57Z",
+        "candidate": "756451dc9b4c2447e9cc899e46d1137d27447874",
+        "merged": "2026-12-17T15:38:04Z",
+        "qa": "First attempt failed. A revised candidate completed QA.",
+        "providerLedger": [
+          {
+            "stage": "launch",
+            "model": "tencent/hy-mt2-30b-a3b",
+            "calls": 12,
+            "input": 9056,
+            "output": 3709,
+            "micros": 1764
+          },
+          {
+            "stage": "launch",
+            "model": "additional service",
+            "calls": 26,
+            "input": 54862,
+            "output": 1272,
+            "micros": 2307
+          }
+        ],
+        "portalExecutionUsage": [
+          {
+            "source": "legacy",
+            "executions": 5,
+            "input": 95977,
+            "cached": null,
+            "output": 63987,
+            "total": 159964
+          },
+          {
+            "source": "provider",
+            "executions": 3,
+            "input": 28840,
+            "cached": 0,
+            "output": 4433,
+            "total": 33273
+          }
+        ]
+      },
+      "change1": {
+        "sourcePublishedBy": "2026-12-17T15:38:08Z",
+        "sent": "2026-12-17T15:38:44.762Z",
+        "prOpened": "2026-12-17T15:42:00Z",
+        "requested": 3,
+        "unchanged": 28,
+        "changedExisting": 23,
+        "added": 3,
+        "manualCorrection": "a70654adc4018eada897003e26835dea4ce6bbb2",
+        "correctedBy": "2026-12-17T15:50:33Z",
+        "merged": "2026-12-17T15:51:53Z",
+        "qa": "Failed. The delivery scope excluded the embedded page. Manual recovery preserved existing translations and rebuilt the page.",
+        "providerLedger": [
+          {
+            "stage": "translation",
+            "model": "tencent/hy-mt2-30b-a3b",
+            "calls": 2,
+            "input": 2425,
+            "output": 1540,
+            "micros": 634
+          },
+          {
+            "stage": "apply",
+            "model": "additional service",
+            "calls": 18,
+            "input": 20082,
+            "output": 1075,
+            "micros": 844
+          }
+        ],
+        "portalExecutionUsage": [
+          {
+            "source": "legacy",
+            "executions": 2,
+            "input": 23709,
+            "cached": null,
+            "output": 15805,
+            "total": 39514
+          },
+          {
+            "source": "provider",
+            "executions": 1,
+            "input": 18310,
+            "cached": 0,
+            "output": 960,
+            "total": 19270
+          }
+        ],
+        "started": "2026-12-17T15:38:45.715Z",
+        "finished": "2026-12-17T15:39:02.578Z",
+        "model": "tencent/hy-mt2-30b-a3b",
+        "input": 2425,
+        "output": 1540,
+        "translationMicros": 634
+      },
+      "change2": {
+        "sourcePublishedBy": "2026-12-17T15:51:57Z",
+        "sent": "2026-12-17T15:52:23.247Z",
+        "requested": 2,
+        "unchanged": 36,
+        "changedExisting": 18,
+        "added": 2,
+        "providerLedger": [
+          {
+            "stage": "apply",
+            "model": "additional service",
+            "calls": 18,
+            "input": 20710,
+            "output": 1077,
+            "micros": 872
+          },
+          {
+            "stage": "translation",
+            "model": "tencent/hy-mt2-30b-a3b",
+            "calls": 2,
+            "input": 2545,
+            "output": 1778,
+            "micros": 713
+          }
+        ],
+        "portalExecutionUsage": [
+          {
+            "source": "legacy",
+            "executions": 2,
+            "input": 34335,
+            "cached": null,
+            "output": 22890,
+            "total": 57225
+          },
+          {
+            "source": "provider",
+            "executions": 1,
+            "input": 18944,
+            "cached": 0,
+            "output": 962,
+            "total": 19906
+          }
+        ],
+        "started": "2026-12-17T15:52:24.211Z",
+        "finished": "2026-12-17T15:53:45.355Z",
+        "model": "tencent/hy-mt2-30b-a3b",
+        "input": 2545,
+        "output": 1778,
+        "translationMicros": 713,
+        "prOpened": "2026-12-17T15:56:18Z",
+        "qa": "Failed on the initial PR. The live timetable still used the old restriction.",
+        "manualCorrection": "325ed61a19b0a02cfcb7b9804898a9079eead8bc",
+        "correctedBy": "2026-12-17T16:05:13Z",
+        "merged": "2026-12-17T16:06:03Z"
+      }
+    },
+    "app": {
+      "launch": {
+        "sent": "2026-12-17T13:05:19.837Z",
+        "discovered": 18,
+        "firstCommit": "b4ce3179a2448df1a37742cc29aeaea0b9cfe06e",
+        "firstCommitAt": "2026-12-17T13:27:48Z",
+        "attempts": 1,
+        "reason": "npm test exit 127, esbuild missing",
+        "manualPrOpened": "2026-12-17T13:39:36Z",
+        "manualMerge": "2026-12-17T13:41:20Z",
+        "qa": "Failed on missing esbuild. The unmodified candidate was tested locally and a PR opened manually.",
+        "providerLedger": [
+          {
+            "stage": "launch",
+            "model": "tencent/hy-mt2-30b-a3b",
+            "calls": 8,
+            "input": 3757,
+            "output": 1959,
+            "micros": 855
+          },
+          {
+            "stage": "launch",
+            "model": "additional service",
+            "calls": 2,
+            "input": 2794,
+            "output": 116,
+            "micros": 117
+          }
+        ],
+        "portalExecutionUsage": [
+          {
+            "source": "legacy",
+            "executions": 2,
+            "input": 52367,
+            "cached": null,
+            "output": 34912,
+            "total": 87279
+          },
+          {
+            "source": "provider",
+            "executions": 1,
+            "input": 3757,
+            "cached": 0,
+            "output": 1959,
+            "total": 5716
+          }
+        ]
+      },
+      "change1": {
+        "sourcePublishedBy": "2026-12-17T13:41:24Z",
+        "sent": "2026-12-17T13:42:40.863Z",
+        "started": "2026-12-17T13:42:42.668Z",
+        "finished": "2026-12-17T13:42:56.464Z",
+        "missing": 3,
+        "unchanged": 4,
+        "translated": 3,
+        "model": "tencent/hy-mt2-30b-a3b",
+        "input": 749,
+        "output": 279,
+        "translationMicros": 138,
+        "prOpened": "2026-12-17T13:44:50Z",
+        "merged": "2026-12-17T15:38:13Z",
+        "qa": "Inconclusive. Stale or invalid suggestions absent from the sample.",
+        "providerLedger": [
+          {
+            "stage": "translation",
+            "model": "tencent/hy-mt2-30b-a3b",
+            "calls": 2,
+            "input": 749,
+            "output": 279,
+            "micros": 138
+          },
+          {
+            "stage": "apply",
+            "model": "additional service",
+            "calls": 2,
+            "input": 1756,
+            "output": 115,
+            "micros": 74
+          }
+        ],
+        "portalExecutionUsage": [
+          {
+            "source": "legacy",
+            "executions": 2,
+            "input": 17836,
+            "cached": null,
+            "output": 11890,
+            "total": 29726
+          }
+        ],
+        "requested": 3,
+        "added": 3,
+        "changedExisting": 0
+      },
+      "change2": {
+        "sourcePublishedBy": "2026-12-17T15:43:23Z",
+        "sent": "2026-12-17T15:44:22.113Z",
+        "prOpened": "2026-12-17T15:48:30Z",
+        "requested": 5,
+        "unchanged": 4,
+        "changedExisting": 0,
+        "added": 5,
+        "merged": "2026-12-17T15:55:23Z",
+        "qa": "Inconclusive. Local checks found three superseded keys in the delivered catalogs.",
+        "manualCorrection": "c78452386c09109d93543fff30a3eed6b58c9ecf",
+        "providerLedger": [
+          {
+            "stage": "apply",
+            "model": "additional service",
+            "calls": 2,
+            "input": 1762,
+            "output": 115,
+            "micros": 74
+          },
+          {
+            "stage": "translation",
+            "model": "tencent/hy-mt2-30b-a3b",
+            "calls": 2,
+            "input": 794,
+            "output": 340,
+            "micros": 159
+          }
+        ],
+        "portalExecutionUsage": [
+          {
+            "source": "legacy",
+            "executions": 2,
+            "input": 14152,
+            "cached": null,
+            "output": 9434,
+            "total": 23586
+          }
+        ],
+        "started": "2026-12-17T15:44:24.052Z",
+        "finished": "2026-12-17T15:44:28.087Z",
+        "model": "tencent/hy-mt2-30b-a3b",
+        "input": 794,
+        "output": 340,
+        "translationMicros": 159
+      }
+    },
+    "api": {
+      "launch": {
+        "sent": "2026-12-17T13:13:24.098Z",
+        "discovered": 7,
+        "initiallyDiscovered": 0,
+        "firstCommit": "758a9e72205fb8abac9f3e0d93723396387f71e8",
+        "firstCommitAt": "2026-12-17T13:26:02Z",
+        "attempts": 1,
+        "prOpened": "2026-12-17T13:33:50Z",
+        "merged": "2026-12-17T13:36:23Z",
+        "qaPassed": 7,
+        "qaTotal": 9,
+        "qa": "Completed after a separate English preparation. Check coverage was partial.",
+        "providerLedger": [
+          {
+            "stage": "launch",
+            "model": "tencent/hy-mt2-30b-a3b",
+            "calls": 4,
+            "input": 1590,
+            "output": 756,
+            "micros": 340
+          },
+          {
+            "stage": "launch",
+            "model": "additional service",
+            "calls": 2,
+            "input": 3118,
+            "output": 116,
+            "micros": 131
+          }
+        ],
+        "portalExecutionUsage": [
+          {
+            "source": "legacy",
+            "executions": 3,
+            "input": 40539,
+            "cached": null,
+            "output": 27026,
+            "total": 67565
+          },
+          {
+            "source": "provider",
+            "executions": 1,
+            "input": 1590,
+            "cached": 0,
+            "output": 756,
+            "total": 2346
+          }
+        ]
+      },
+      "change1": {
+        "sourcePublishedBy": "2026-12-17T13:36:28Z",
+        "sent": "2026-12-17T13:37:23.113Z",
+        "started": "2026-12-17T13:37:24.555Z",
+        "finished": "2026-12-17T13:37:31.498Z",
+        "missing": 2,
+        "unchanged": 0,
+        "translated": 2,
+        "model": "tencent/hy-mt2-30b-a3b",
+        "input": 741,
+        "output": 221,
+        "translationMicros": 120,
+        "prOpened": "2026-12-17T13:38:54Z",
+        "merged": "2026-12-17T13:41:59Z",
+        "qa": "Inconclusive. Stale or invalid suggestions absent from the sample.",
+        "providerLedger": [
+          {
+            "stage": "apply",
+            "model": "additional service",
+            "calls": 15,
+            "input": 15352,
+            "output": 898,
+            "micros": 643
+          },
+          {
+            "stage": "translation",
+            "model": "tencent/hy-mt2-30b-a3b",
+            "calls": 2,
+            "input": 741,
+            "output": 221,
+            "micros": 120
+          }
+        ],
+        "portalExecutionUsage": [
+          {
+            "source": "legacy",
+            "executions": 4,
+            "input": 35317,
+            "cached": null,
+            "output": 23544,
+            "total": 58861
+          },
+          {
+            "source": "provider",
+            "executions": 3,
+            "input": 13592,
+            "cached": 0,
+            "output": 783,
+            "total": 14375
+          }
+        ],
+        "requested": 2,
+        "added": 2,
+        "changedExisting": 0
+      },
+      "change2": {
+        "sourcePublishedBy": "2026-12-17T13:44:06Z",
+        "sent": "2026-12-17T15:38:23.202Z",
+        "prOpened": "2026-12-17T15:41:32Z",
+        "requested": 4,
+        "unchanged": 0,
+        "changedExisting": 2,
+        "added": 2,
+        "merged": "2026-12-17T15:47:28Z",
+        "qa": "Completed on the PR head.",
+        "providerLedger": [
+          {
+            "stage": "apply",
+            "model": "additional service",
+            "calls": 2,
+            "input": 1760,
+            "output": 115,
+            "micros": 74
+          },
+          {
+            "stage": "translation",
+            "model": "tencent/hy-mt2-30b-a3b",
+            "calls": 2,
+            "input": 586,
+            "output": 200,
+            "micros": 103
+          }
+        ],
+        "portalExecutionUsage": [
+          {
+            "source": "legacy",
+            "executions": 3,
+            "input": 20530,
+            "cached": null,
+            "output": 13686,
+            "total": 34216
+          }
+        ],
+        "started": "2026-12-17T15:38:25.481Z",
+        "finished": "2026-12-17T15:38:32.766Z",
+        "model": "tencent/hy-mt2-30b-a3b",
+        "input": 586,
+        "output": 200,
+        "translationMicros": 103
+      }
+    },
+    "replay": {
+      "launch": {
+        "sent": "2026-12-17T15:35:38.777Z",
+        "discovered": 18,
+        "tree": "upload refused (403)",
+        "baseline": "111cb64071cbe89155724ec9ea368281230cacde",
+        "providerLedger": [
+          {
+            "stage": "launch",
+            "model": "tencent/hy-mt2-30b-a3b",
+            "calls": 4,
+            "input": 4562,
+            "output": 3744,
+            "micros": 1442
+          },
+          {
+            "stage": "launch",
+            "model": "additional service",
+            "calls": 5,
+            "input": 7753,
+            "output": 296,
+            "micros": 326
+          }
+        ],
+        "portalExecutionUsage": [
+          {
+            "source": "legacy",
+            "executions": 3,
+            "input": 63668,
+            "cached": null,
+            "output": 42446,
+            "total": 106114
+          },
+          {
+            "source": "provider",
+            "executions": 2,
+            "input": 9513,
+            "cached": 0,
+            "output": 3924,
+            "total": 13437
+          }
+        ],
+        "firstCommit": "df7c8956ed29e0a18043235ab3418449e1a9fbcf",
+        "firstCommitAt": "2026-12-17T16:00:44Z",
+        "qaHistory": [
+          {
+            "at": "2026-12-17T16:01:27.578Z",
+            "exit": 127,
+            "reason": "missing esbuild"
+          },
+          {
+            "at": "2026-12-17T16:01:53.888Z",
+            "exit": 127,
+            "reason": "missing esbuild"
+          },
+          {
+            "at": "2026-12-17T16:02:11.190Z",
+            "install": true,
+            "exit": 0,
+            "testsPassed": 10,
+            "testsFailed": 0
+          }
+        ],
+        "qaFirst": "Failed after npm test recovered. Missing browser icon. Managed browser lacked Japanese fonts. Generation evidence was incomplete.",
+        "qaFirstAt": "2026-12-17T16:07:48.051Z",
+        "baselineProbe": [
+          {
+            "commit": "111cb64071cbe89155724ec9ea368281230cacde",
+            "page": 200,
+            "explicitIcon": false,
+            "icon": 404
+          },
+          {
+            "commit": "df7c8956ed29e0a18043235ab3418449e1a9fbcf",
+            "page": 200,
+            "explicitIcon": false,
+            "icon": 404
+          }
+        ],
+        "retryCommit": "7a50c83db6be582182272b5c02e156b0a2acb9a8",
+        "retryAt": "2026-12-17T16:10:43Z",
+        "retryChange": "Inline icon only. Both candidates passed 10 local repository tests and 48 independent behavior checks. Their samples and catalog files match.",
+        "retryQa": "Inconclusive. Production QA ran all 10 tests successfully, but lacked independent evidence for AC-2 and AC-3. Task failed. The PR was opened manually after the task ended.",
+        "retryTestAt": "2026-12-17T16:19:14.562Z",
+        "manualPrOpened": "2026-12-17T16:21:26Z"
+      }
+    }
+  },
+  "opus": {
+    "api": {
+      "launch": {
+        "sent": "2026-12-17T13:09:29.337Z",
+        "model": "Opus 5.5 Max",
+        "tool": "Claude desktop Code",
+        "runningAsOf": "2026-12-17T13:37:23Z",
+        "completeBy": "2026-12-17T13:39:55Z",
+        "input": null,
+        "cached": null,
+        "output": null,
+        "invoiceUsd": null,
+        "candidate": "d1bf0c6ad3649ce332b3ee632c4925b5f8c66a60"
+      },
+      "change1": {
+        "sent": "2026-12-17T13:42:01.744Z",
+        "model": "Opus 5.5 Max",
+        "tool": "Claude desktop Code",
+        "runningAsOf": "2026-12-17T13:44:34Z",
+        "completeBy": "2026-12-17T13:54:19Z",
+        "input": null,
+        "cached": null,
+        "output": null,
+        "invoiceUsd": null,
+        "candidate": "e2df2922208bd4f1226e0a3263d132bdb58f0ee9"
+      },
+      "change2": {
+        "sent": "2026-12-17T15:42:29.697Z",
+        "model": "Opus 5.5 Max",
+        "tool": "Claude desktop Code",
+        "runningAsOf": "2026-12-17T15:48:45.325Z",
+        "completeBy": "2026-12-17T15:49:20.788Z",
+        "input": null,
+        "cached": null,
+        "output": null,
+        "invoiceUsd": null,
+        "candidate": "4ce1304cf989e197bd9a2c86baefa2977e3934bb"
+      }
+    },
+    "app": {
+      "launch": {
+        "sent": "2026-12-17T13:11:04.889Z",
+        "model": "Opus 5.5 Max",
+        "tool": "Claude desktop Code",
+        "runningAsOf": "2026-12-17T13:40:05Z",
+        "completeBy": "2026-12-17T13:42:18Z",
+        "input": null,
+        "cached": null,
+        "output": null,
+        "invoiceUsd": null,
+        "candidate": "104921ed30ac2e7aa2a788f77adb3976197a06cc"
+      },
+      "change1": {
+        "sent": "2026-12-17T13:44:08.640Z",
+        "model": "Opus 5.5 Max",
+        "tool": "Claude desktop Code",
+        "runningAsOf": "2026-12-17T13:44:34Z",
+        "completeBy": "2026-12-17T13:54:19Z",
+        "input": null,
+        "cached": null,
+        "output": null,
+        "invoiceUsd": null,
+        "candidate": "bab0ecb6fe552c425f2400e56efe0c6efa71a034"
+      },
+      "change2": {
+        "sent": "2026-12-17T15:42:42.614Z",
+        "model": "Opus 5.5 Max",
+        "tool": "Claude desktop Code",
+        "runningAsOf": "2026-12-17T15:49:52.823Z",
+        "completeBy": "2026-12-17T15:50:35.453Z",
+        "input": null,
+        "cached": null,
+        "output": null,
+        "invoiceUsd": null,
+        "candidate": "0455c34d2005272ee2c70f8eb1075770f7704e7e"
+      }
+    },
+    "site": {
+      "launch": {
+        "sent": "2026-12-17T13:10:22.437Z",
+        "model": "Opus 5.5 Max",
+        "tool": "Claude desktop Code",
+        "runningAsOf": "2026-12-17T13:34:31Z",
+        "completeBy": "2026-12-17T13:35:02Z",
+        "input": null,
+        "cached": null,
+        "output": null,
+        "invoiceUsd": null,
+        "candidate": "7cb8a19c7d5c8e856cb3178674c1d2d2395a2e04"
+      },
+      "change1": {
+        "sent": "2026-12-17T13:37:14.756Z",
+        "model": "Opus 5.5 Max",
+        "tool": "Claude desktop Code",
+        "runningAsOf": "2026-12-17T13:42:17Z",
+        "completeBy": "2026-12-17T13:44:25Z",
+        "input": null,
+        "cached": null,
+        "output": null,
+        "invoiceUsd": null,
+        "candidate": "02ffefa4cc5b77a6f7701a1116f4f1e8b369a5c7"
+      },
+      "change2": {
+        "sent": "2026-12-17T15:41:45.673Z",
+        "model": "Opus 5.5 Max",
+        "tool": "Claude desktop Code",
+        "runningAsOf": "2026-12-17T15:46:31.581Z",
+        "completeBy": "2026-12-17T15:47:38.205Z",
+        "input": null,
+        "cached": null,
+        "output": null,
+        "invoiceUsd": null,
+        "candidate": "1ce540dc88a18edfe691556ea20894c9bb6c7e52"
+      }
+    }
+  },
+  "tests": {
+    "codex-api-change1": {
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0
+    },
+    "codex-api-change2": {
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0
+    },
+    "codex-api-launch": {
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0
+    },
+    "codex-app-change1": {
+      "passed": 13,
+      "failed": 0,
+      "skipped": 0
+    },
+    "codex-app-change2": {
+      "passed": 13,
+      "failed": 0,
+      "skipped": 0
+    },
+    "codex-app-launch": {
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0
+    },
+    "codex-site-change1": {
+      "passed": 12,
+      "failed": 0,
+      "skipped": 0
+    },
+    "codex-site-change2": {
+      "passed": 13,
+      "failed": 0,
+      "skipped": 0
+    },
+    "codex-site-launch": {
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0
+    },
+    "coroid-api-change1": {
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0
+    },
+    "coroid-api-change2": {
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0
+    },
+    "coroid-api-launch": {
+      "passed": 8,
+      "failed": 0,
+      "skipped": 0
+    },
+    "coroid-app-change1": {
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0
+    },
+    "coroid-app-change2": {
+      "passed": 11,
+      "failed": 0,
+      "skipped": 0
+    },
+    "coroid-app-launch": {
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0
+    },
+    "coroid-site-change1": {
+      "passed": 4,
+      "failed": 1,
+      "skipped": 0
+    },
+    "coroid-site-change2": {
+      "passed": 5,
+      "failed": 1,
+      "skipped": 0
+    },
+    "coroid-site-launch": {
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0
+    },
+    "opus-api-change1": {
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0
+    },
+    "opus-api-change2": {
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0
+    },
+    "opus-api-launch": {
+      "passed": 18,
+      "failed": 0,
+      "skipped": 0
+    },
+    "opus-app-change1": {
+      "passed": 41,
+      "failed": 0,
+      "skipped": 0
+    },
+    "opus-app-change2": {
+      "passed": 44,
+      "failed": 0,
+      "skipped": 0
+    },
+    "opus-app-launch": {
+      "passed": 38,
+      "failed": 0,
+      "skipped": 0
+    },
+    "opus-site-change1": {
+      "passed": 60,
+      "failed": 0,
+      "skipped": 0
+    },
+    "opus-site-change2": {
+      "passed": 66,
+      "failed": 0,
+      "skipped": 0
+    },
+    "opus-site-launch": {
+      "passed": 55,
+      "failed": 0,
+      "skipped": 0
+    },
+    "repair-app-change2": {
+      "passed": 11,
+      "failed": 0,
+      "skipped": 0
+    },
+    "repair-site-change1": {
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0
+    },
+    "repair-site-change2": {
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0
+    },
+    "repeat-app-launch": {
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0
+    },
+    "replay-app-launch": {
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0
+    },
+    "source-api-change1": {
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0
+    },
+    "source-api-change2": {
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0
+    },
+    "source-app-change1": {
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0
+    },
+    "source-app-change2": {
+      "passed": 11,
+      "failed": 0,
+      "skipped": 0
+    },
+    "source-site-change1": {
+      "passed": 4,
+      "failed": 1,
+      "skipped": 0
+    },
+    "source-site-change2": {
+      "passed": 5,
+      "failed": 1,
+      "skipped": 0
+    }
+  },
+  "observedProviderMicros": 11730
+}
