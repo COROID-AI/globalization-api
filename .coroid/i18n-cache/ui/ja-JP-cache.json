@@ -2,11 +2,18 @@
   "version": 3,
   "entries": {
     "notice.bikes": {
-      "sourceHash": "ec2d5a7025300e999db073596b9374ff97e1a9b439579209c102a84c5af4a268",
-      "translationHash": "547c3a52f7512aa17d61805dd51ccaabe92193e5adb69049bad1dc8be4c80f9c",
+      "sourceHash": "995c9051eee13d11078cc24913202ade142e9c5f6a57d0653708d9ba7162a59f",
+      "translationHash": "88561a3438bb6ad9700691b02ed51222dca352fe7c4db4dc5d156303efcb0858",
       "origin": "machine",
       "model": "tencent/hy-mt2-30b-a3b",
-      "contributionId": "2f29c98e-0933-49af-930b-3d28341d7442"
+      "contributionId": "6c05d1bb-a382-4e79-a5e9-1f1d061b5182"
+    },
+    "notice.lock": {
+      "sourceHash": "4da3d39124dfc0c824f9b90306cc2bf469c92a294fe4fc66e3fe722876b1247d",
+      "translationHash": "74e4a4442b9bb9273aaf9f15e16158285fe7e5c6de7864f8c5b4f4606ede912c",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "contributionId": "51fccb6f-9cda-452e-adf9-2633c78d3869"
     }
   }
 }
