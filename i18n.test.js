@@ -137,6 +137,7 @@ test("bundled catalogs pass every catalog check", () => {
     "notice.title",
     "notice.message",
     "notice.reminder",
+    "notice.bikes",
     "error.NOT_FOUND.title",
     "error.NOT_FOUND.message",
     "error.INVALID_COUNT.title",
@@ -187,5 +188,40 @@ test("translations are complete and keep names and IDs intact", () => {
       assert.doesNotMatch(message, /NW-204|\/notice|\d/, `${locale} "${id}" hardcodes a fact`);
     }
     assert.match(formatMessage(locale, "notice.title"), /\bNorthwake\b/, locale);
+  }
+});
+
+test("the bicycle policy is one whole message with each locale's plural forms", () => {
+  // The product limit is 2; 1 exercises the singular, and 21 shows that CLDR
+  // rules, not a trailing digit, pick the form.
+  const expected = {
+    "en-US": [
+      "Each sailing allows up to 1 bicycle. No reservation is required.",
+      "Each sailing allows up to 2 bicycles. No reservation is required.",
+      "Each sailing allows up to 21 bicycles. No reservation is required.",
+    ],
+    "sv-SE": [
+      "Högst 1 cykel får tas med på varje avgång. Ingen förbokning krävs.",
+      "Högst 2 cyklar får tas med på varje avgång. Ingen förbokning krävs.",
+      "Högst 21 cyklar får tas med på varje avgång. Ingen förbokning krävs.",
+    ],
+    "ja-JP": [
+      "各便につき、自転車は1台までお持ち込みいただけます。ご予約は不要です。",
+      "各便につき、自転車は2台までお持ち込みいただけます。ご予約は不要です。",
+      "各便につき、自転車は21台までお持ち込みいただけます。ご予約は不要です。",
+    ],
+  };
+  for (const locale of SUPPORTED_LOCALES) {
+    assert.deepEqual(
+      [1, 2, 21].map((limit) => formatMessage(locale, "notice.bikes", { limit })),
+      expected[locale],
+      locale,
+    );
+    // Both sentences sit inside each plural form, so translators see whole
+    // sentences, and the limit can only arrive through {limit}.
+    const nodes = parseMessage(catalogs.get(locale)["notice.bikes"]);
+    assert.equal(nodes.length, 1, locale);
+    assert.deepEqual([nodes[0].type, nodes[0].name], ["plural", "limit"], locale);
+    assert.throws(() => formatMessage(locale, "notice.bikes", {}), TypeError, locale);
   }
 });

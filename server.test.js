@@ -21,6 +21,10 @@ test("English baseline over HTTP", async (t) => {
       notice.message,
       new RegExp(count + " passenger" + (count === 1 ? "" : "s") + "\\b"),
     );
+    assert.equal(
+      notice.bikes,
+      "Each sailing allows up to 2 bicycles. No reservation is required.",
+    );
   }
   for (const count of ["0", "7", "", "1.5", "2x", "-1"])
     assert.equal((await get("/notice?count=" + count)).status, 400);

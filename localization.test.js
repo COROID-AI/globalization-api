@@ -34,7 +34,7 @@ async function get(path, init) {
 // (U+0020, U+00A0 or U+202F); the exact characters are checked against Intl.
 const plainSpaces = (text) => text.replace(/[\u00a0\u202f]/g, " ");
 
-const NOTICE_FIELDS = ["code", "count", "totalMinor", "currency", "departure", "title", "message", "reminder", "when", "price"];
+const NOTICE_FIELDS = ["code", "count", "totalMinor", "currency", "departure", "title", "message", "reminder", "when", "price", "bikes"];
 const ERROR_FIELDS = ["code", "title", "message"];
 const DEPARTURE = "2027-03-28T15:30:00Z";
 
@@ -53,6 +53,7 @@ const EXPECTED = {
       "Booking NW-204 covers 6 passengers.",
     ],
     reminder: "Board at Pier 4. The gate closes 15 minutes before departure.",
+    bikes: "Each sailing allows up to 2 bicycles. No reservation is required.",
     when: "Mar 28, 2027, 11:30 AM", // EDT, UTC−4
     prices: ["$124.50", "$249.00", "$373.50", "$498.00", "$622.50", "$747.00"],
     NOT_FOUND: ["Route not found", "Request a boarding notice at /notice."],
@@ -72,6 +73,7 @@ const EXPECTED = {
       "Bokning NW-204 gäller 6 passagerare.",
     ],
     reminder: "Gå ombord vid pir 4. Gaten stänger 15 minuter före avgång.",
+    bikes: "Högst 2 cyklar får tas med på varje avgång. Ingen förbokning krävs.",
     when: "28 mars 2027 17:30", // summer time (UTC+2) began at 01:00 UTC that day
     prices: ["1 290,00 kr", "2 580,00 kr", "3 870,00 kr", "5 160,00 kr", "6 450,00 kr", "7 740,00 kr"],
     NOT_FOUND: ["Sökvägen hittades inte", "Hämta ett ombordstigningsbesked via /notice."],
@@ -91,6 +93,7 @@ const EXPECTED = {
       "ご予約 NW-204 は6名様分です。",
     ],
     reminder: "4番桟橋からご乗船ください。ゲートは出航の15分前に閉まります。",
+    bikes: "各便につき、自転車は2台までお持ち込みいただけます。ご予約は不要です。",
     when: "2027/03/29 0:30", // UTC+9 is already the next calendar day
     prices: ["￥18,900", "￥37,800", "￥56,700", "￥75,600", "￥94,500", "￥113,400"],
     NOT_FOUND: ["パスが見つかりません", "乗船案内は /notice にリクエストしてください。"],
@@ -142,8 +145,11 @@ test("each locale serves a complete notice for 1 to 6 passengers", async () => {
       assert.equal(notice.currency, expected.currency, label);
       assert.equal(notice.departure, DEPARTURE, label);
       assert.equal(notice.title, expected.title, label);
+      // The boarding message and reminder stay exactly as before; the bicycle
+      // policy is its own field and the same for every group size.
       assert.equal(notice.message, expected.messages[count - 1], label);
       assert.equal(notice.reminder, expected.reminder, label);
+      assert.equal(notice.bikes, expected.bikes, label);
       assert.equal(plainSpaces(notice.when), expected.when, label);
       assert.equal(notice.when, when, label);
       assert.equal(plainSpaces(notice.price), expected.prices[count - 1], label);
@@ -163,13 +169,15 @@ test("fares are separate market prices at standard currency precision", () => {
   assert.deepEqual(fares, { "en-US": "USD 12450", "sv-SE": "SEK 129000", "ja-JP": "JPY 18900" });
 });
 
-test("the default locale is byte-for-byte the english-v1 product", async () => {
+test("the default locale is byte-for-byte the english-v1 product plus the bicycle policy", async () => {
   for (const query of ["", "?count=1", "?count=2", "?count=6", "?count=3&locale=", "?count=3&locale=fr-FR"]) {
     const response = await get("/notice" + query);
     assert.equal(response.status, 200, query);
     assert.equal(response.language, "en-US", query);
     const count = Number(new URLSearchParams(query).get("count") ?? 1);
-    assert.equal(response.text, JSON.stringify(englishV1Notice(count)), query);
+    // Every english-v1 field keeps its bytes and position; bikes is appended.
+    const expected = { ...englishV1Notice(count), bikes: EXPECTED["en-US"].bikes };
+    assert.equal(response.text, JSON.stringify(expected), query);
   }
 });
 
