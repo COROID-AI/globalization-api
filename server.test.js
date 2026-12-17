@@ -24,7 +24,8 @@ function englishCopy(count) {
     title: "Your Northwake crossing is confirmed",
     message: `Booking NW-204 covers ${count} ${count === 1 ? "passenger" : "passengers"}.`,
     reminder: "Board at Pier 4. The gate closes 15 minutes before departure.",
-    bikes: "Each sailing allows up to 2 bicycles. No reservation is required.",
+    bikes: "Each sailing allows up to 1 bicycle. Advance reservation is required.",
+    lock: "Bring your own lock.",
   };
 }
 
@@ -52,11 +53,15 @@ function marketCopy(locale) {
       : english;
 }
 
-test("English bicycle policy uses the singular for a limit of one", () => {
+test("English bicycle policy requires advance reservation and formats the limit", () => {
   const copy = marketCopy("en-US");
   assert.equal(
     copy("notice.bikes", undefined, { limit: 1 }),
-    "Each sailing allows up to 1 bicycle. No reservation is required.",
+    "Each sailing allows up to 1 bicycle. Advance reservation is required.",
+  );
+  assert.equal(
+    copy("notice.bikes", undefined, { limit: 2 }),
+    "Each sailing allows up to 2 bicycles. Advance reservation is required.",
   );
 });
 
@@ -142,7 +147,8 @@ test("Boarding API over HTTP", async (t) => {
           title: copy("notice.title", english.title, { brand: "Northwake" }),
           message: copy("notice.message", english.message, { bookingId: "NW-204", count }),
           reminder: copy("notice.reminder", english.reminder, { pier: 4, minutes: 15 }),
-          bikes: copy("notice.bikes", english.bikes, { limit: 2 }),
+          bikes: copy("notice.bikes", english.bikes, { limit: 1 }),
+          lock: copy("notice.lock", english.lock),
           when: date.format(new Date(departure)),
           price: money.format(totalMajor),
         });
