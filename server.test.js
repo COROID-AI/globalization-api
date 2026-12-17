@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { once } from "node:events";
 import { server } from "./http.js";
+import { formatBicyclePolicy, getLocalization } from "./localization.js";
 
 const departure = "2027-03-28T15:30:00Z";
 const markets = {
@@ -16,6 +17,8 @@ const markets = {
         ? "Booking NW-204 covers 1 passenger."
         : `Booking NW-204 covers ${count} passengers.`,
     reminder: "Board at Pier 4. The gate closes 15 minutes before departure.",
+    bikes: "Each sailing allows up to 2 bicycles. No reservation is required.",
+    singleBike: "Each sailing allows up to 1 bicycle. No reservation is required.",
     invalidCount: {
       code: "INVALID_COUNT",
       title: "Check your group size",
@@ -35,6 +38,8 @@ const markets = {
     title: "Din resa med Northwake är bekräftad",
     message: (count) => `Bokning NW-204 gäller ${count} passagerare.`,
     reminder: "Gå ombord vid pir 4. Gaten stänger 15 minuter före avgång.",
+    bikes: "Högst 2 cyklar får tas med per avgång. Ingen bokning krävs.",
+    singleBike: "Högst 1 cykel får tas med per avgång. Ingen bokning krävs.",
     invalidCount: {
       code: "INVALID_COUNT",
       title: "Kontrollera antalet passagerare",
@@ -54,6 +59,8 @@ const markets = {
     title: "Northwakeの乗船予約が確定しました",
     message: (count) => `予約番号NW-204のご乗船人数は${count}名です。`,
     reminder: "4番桟橋でご乗船ください。乗船口は出航の15分前に閉まります。",
+    bikes: "各便につき、自転車は2台までお持ち込みいただけます。予約は不要です。",
+    singleBike: "各便につき、自転車は1台までお持ち込みいただけます。予約は不要です。",
     invalidCount: {
       code: "INVALID_COUNT",
       title: "乗船人数をご確認ください",
@@ -87,8 +94,15 @@ function expectedNotice(locale, count) {
       style: "currency",
       currency: market.currency,
     }),
+    bikes: market.bikes,
   };
 }
+
+test("Bicycle policy text for a limit of one", () => {
+  for (const [locale, market] of Object.entries(markets)) {
+    assert.equal(formatBicyclePolicy(getLocalization(locale), 1), market.singleBike, locale);
+  }
+});
 
 test("Boarding notices over HTTP", async (t) => {
   server.listen(0, "127.0.0.1");

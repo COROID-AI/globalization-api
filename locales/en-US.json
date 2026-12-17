@@ -5,7 +5,11 @@
       "one": "Booking {booking} covers {count} passenger.",
       "other": "Booking {booking} covers {count} passengers."
     },
-    "reminder": "Board at Pier {pier}. The gate closes {minutes} minutes before departure."
+    "reminder": "Board at Pier {pier}. The gate closes {minutes} minutes before departure.",
+    "bikes": {
+      "one": "Each sailing allows up to {limit} bicycle. No reservation is required.",
+      "other": "Each sailing allows up to {limit} bicycles. No reservation is required."
+    }
   },
   "invalidCount": {
     "title": "Check your group size",

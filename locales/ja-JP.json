@@ -4,7 +4,10 @@
     "message": {
       "other": "予約番号{booking}のご乗船人数は{count}名です。"
     },
-    "reminder": "{pier}番桟橋でご乗船ください。乗船口は出航の{minutes}分前に閉まります。"
+    "reminder": "{pier}番桟橋でご乗船ください。乗船口は出航の{minutes}分前に閉まります。",
+    "bikes": {
+      "other": "各便につき、自転車は{limit}台までお持ち込みいただけます。予約は不要です。"
+    }
   },
   "invalidCount": {
     "title": "乗船人数をご確認ください",

@@ -1,9 +1,14 @@
 import { createServer } from "node:http";
-import { formatMessage, getLocalization } from "./localization.js";
+import {
+  formatBicyclePolicy,
+  formatMessage,
+  getLocalization,
+} from "./localization.js";
 
 const noticePath = "/notice";
 const minPassengers = 1;
 const maxPassengers = 6;
+const bicycleLimit = 2;
 const departure = "2027-03-28T15:30:00Z";
 
 export const server = createServer((req, res) => {
@@ -60,5 +65,6 @@ export const server = createServer((req, res) => {
     }),
     when: localization.dateTime.format(new Date(departure)),
     price: localization.formatPrice(totalMinor),
+    bikes: formatBicyclePolicy(localization, bicycleLimit),
   });
 });

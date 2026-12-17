@@ -43,3 +43,9 @@ export function getLocalization(locale) {
 export function formatMessage(template, values) {
   return template.replace(/\{(\w+)\}/g, (_, name) => values[name]);
 }
+
+export function formatBicyclePolicy({ catalog, number, pluralRules }, limit) {
+  const { bikes } = catalog.confirmed;
+  const template = bikes[pluralRules.select(limit)] ?? bikes.other;
+  return formatMessage(template, { limit: number.format(limit) });
+}

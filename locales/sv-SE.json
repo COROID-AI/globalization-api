@@ -4,7 +4,11 @@
     "message": {
       "other": "Bokning {booking} gäller {count} passagerare."
     },
-    "reminder": "Gå ombord vid pir {pier}. Gaten stänger {minutes} minuter före avgång."
+    "reminder": "Gå ombord vid pir {pier}. Gaten stänger {minutes} minuter före avgång.",
+    "bikes": {
+      "one": "Högst {limit} cykel får tas med per avgång. Ingen bokning krävs.",
+      "other": "Högst {limit} cyklar får tas med per avgång. Ingen bokning krävs."
+    }
   },
   "invalidCount": {
     "title": "Kontrollera antalet passagerare",
