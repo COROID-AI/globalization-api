@@ -8,7 +8,7 @@ import {
 const noticePath = "/notice";
 const minPassengers = 1;
 const maxPassengers = 6;
-const bicycleLimit = 2;
+const bicycleLimit = 1;
 const departure = "2027-03-28T15:30:00Z";
 
 export const server = createServer((req, res) => {
@@ -46,7 +46,7 @@ export const server = createServer((req, res) => {
   }
 
   const totalMinor = localization.fareMinor * count;
-  const { title, message, reminder } = catalog.confirmed;
+  const { title, message, reminder, lock } = catalog.confirmed;
   const passengerMessage = message[pluralRules.select(count)] ?? message.other;
   send(200, {
     code: "CONFIRMED",
@@ -66,5 +66,6 @@ export const server = createServer((req, res) => {
     when: localization.dateTime.format(new Date(departure)),
     price: localization.formatPrice(totalMinor),
     bikes: formatBicyclePolicy(localization, bicycleLimit),
+    lock,
   });
 });

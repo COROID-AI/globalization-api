@@ -6,9 +6,10 @@
     },
     "reminder": "Gå ombord vid pir {pier}. Gaten stänger {minutes} minuter före avgång.",
     "bikes": {
-      "one": "Högst {limit} cykel får tas med per avgång. Ingen bokning krävs.",
-      "other": "Högst {limit} cyklar får tas med per avgång. Ingen bokning krävs."
-    }
+      "one": "Högst {limit} cykel får tas med per avgång. Förhandsbokning krävs.",
+      "other": "Högst {limit} cyklar får tas med per avgång. Förhandsbokning krävs."
+    },
+    "lock": "Ta med eget lås."
   },
   "invalidCount": {
     "title": "Kontrollera antalet passagerare",

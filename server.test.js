@@ -17,8 +17,9 @@ const markets = {
         ? "Booking NW-204 covers 1 passenger."
         : `Booking NW-204 covers ${count} passengers.`,
     reminder: "Board at Pier 4. The gate closes 15 minutes before departure.",
-    bikes: "Each sailing allows up to 2 bicycles. No reservation is required.",
-    singleBike: "Each sailing allows up to 1 bicycle. No reservation is required.",
+    bikes: "Each sailing allows up to 1 bicycle. Advance reservation is required.",
+    multipleBikes: "Each sailing allows up to 2 bicycles. Advance reservation is required.",
+    lock: "Bring your own lock.",
     invalidCount: {
       code: "INVALID_COUNT",
       title: "Check your group size",
@@ -38,8 +39,9 @@ const markets = {
     title: "Din resa med Northwake är bekräftad",
     message: (count) => `Bokning NW-204 gäller ${count} passagerare.`,
     reminder: "Gå ombord vid pir 4. Gaten stänger 15 minuter före avgång.",
-    bikes: "Högst 2 cyklar får tas med per avgång. Ingen bokning krävs.",
-    singleBike: "Högst 1 cykel får tas med per avgång. Ingen bokning krävs.",
+    bikes: "Högst 1 cykel får tas med per avgång. Förhandsbokning krävs.",
+    multipleBikes: "Högst 2 cyklar får tas med per avgång. Förhandsbokning krävs.",
+    lock: "Ta med eget lås.",
     invalidCount: {
       code: "INVALID_COUNT",
       title: "Kontrollera antalet passagerare",
@@ -59,8 +61,9 @@ const markets = {
     title: "Northwakeの乗船予約が確定しました",
     message: (count) => `予約番号NW-204のご乗船人数は${count}名です。`,
     reminder: "4番桟橋でご乗船ください。乗船口は出航の15分前に閉まります。",
-    bikes: "各便につき、自転車は2台までお持ち込みいただけます。予約は不要です。",
-    singleBike: "各便につき、自転車は1台までお持ち込みいただけます。予約は不要です。",
+    bikes: "各便につき、自転車は1台までお持ち込みいただけます。事前予約が必要です。",
+    multipleBikes: "各便につき、自転車は2台までお持ち込みいただけます。事前予約が必要です。",
+    lock: "自転車用の鍵はご持参ください。",
     invalidCount: {
       code: "INVALID_COUNT",
       title: "乗船人数をご確認ください",
@@ -95,12 +98,15 @@ function expectedNotice(locale, count) {
       currency: market.currency,
     }),
     bikes: market.bikes,
+    lock: market.lock,
   };
 }
 
-test("Bicycle policy text for a limit of one", () => {
+test("Bicycle policy requires advance reservation in all plural forms", () => {
   for (const [locale, market] of Object.entries(markets)) {
-    assert.equal(formatBicyclePolicy(getLocalization(locale), 1), market.singleBike, locale);
+    const localization = getLocalization(locale);
+    assert.equal(formatBicyclePolicy(localization, 1), market.bikes, locale);
+    assert.equal(formatBicyclePolicy(localization, 2), market.multipleBikes, locale);
   }
 });
 
