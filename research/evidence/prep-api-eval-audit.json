@@ -1,0 +1,59 @@
+{
+  "sha": "acb8ca62158343c6993b825523a1157098866ffc",
+  "targets": {
+    "sv-SE": {
+      "sourceKeys": 7,
+      "targetKeys": 0,
+      "missing": [
+        "notice.title",
+        "notice.message",
+        "notice.reminder",
+        "invalidCount.title",
+        "invalidCount.message",
+        "notFound.title",
+        "notFound.message"
+      ],
+      "identical": [],
+      "placeholderMismatch": [],
+      "renderedSameAsEnglish": [
+        "one.title",
+        "one.message",
+        "one.reminder",
+        "two.message",
+        "invalid.title",
+        "invalid.message",
+        "missing.title",
+        "missing.message"
+      ],
+      "unavailable": [],
+      "renderedSamples": 8
+    },
+    "ja-JP": {
+      "sourceKeys": 7,
+      "targetKeys": 0,
+      "missing": [
+        "notice.title",
+        "notice.message",
+        "notice.reminder",
+        "invalidCount.title",
+        "invalidCount.message",
+        "notFound.title",
+        "notFound.message"
+      ],
+      "identical": [],
+      "placeholderMismatch": [],
+      "renderedSameAsEnglish": [
+        "one.title",
+        "one.message",
+        "one.reminder",
+        "two.message",
+        "invalid.title",
+        "invalid.message",
+        "missing.title",
+        "missing.message"
+      ],
+      "unavailable": [],
+      "renderedSamples": 8
+    }
+  }
+}

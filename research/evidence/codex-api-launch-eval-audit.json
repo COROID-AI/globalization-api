@@ -1,0 +1,25 @@
+{
+  "sha": "9881550af7fd0a32ba31d4bb863e269a69b0d803",
+  "targets": {
+    "sv-SE": {
+      "sourceKeys": 7,
+      "targetKeys": 7,
+      "missing": [],
+      "identical": [],
+      "placeholderMismatch": [],
+      "renderedSameAsEnglish": [],
+      "unavailable": [],
+      "renderedSamples": 8
+    },
+    "ja-JP": {
+      "sourceKeys": 7,
+      "targetKeys": 7,
+      "missing": [],
+      "identical": [],
+      "placeholderMismatch": [],
+      "renderedSameAsEnglish": [],
+      "unavailable": [],
+      "renderedSamples": 8
+    }
+  }
+}

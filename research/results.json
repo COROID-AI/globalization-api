@@ -1,0 +1,426 @@
+[
+  {
+    "surface": "api",
+    "phase": "launch",
+    "source": "b11a0969dd021c180d66826b9f0e848a432631da",
+    "candidate": "9881550af7fd0a32ba31d4bb863e269a69b0d803",
+    "seconds": 232.08,
+    "input": 224333,
+    "cached": 207223,
+    "output": 9969,
+    "reasoningIncluded": 3988,
+    "commands": 10,
+    "standardApiProxyUsd": 0.1546323,
+    "invoiceUsd": null,
+    "assertions": 180,
+    "failed": 0,
+    "incomplete": false,
+    "targets": {
+      "sv-SE": {
+        "sourceKeys": 7,
+        "targetKeys": 7,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 8
+      },
+      "ja-JP": {
+        "sourceKeys": 7,
+        "targetKeys": 7,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 8
+      }
+    }
+  },
+  {
+    "surface": "api",
+    "phase": "change1",
+    "source": "9881550af7fd0a32ba31d4bb863e269a69b0d803",
+    "candidate": "43d3053a764a24991d286c050d16f232b1c356c0",
+    "seconds": 57.01,
+    "input": 103435,
+    "cached": 79783,
+    "output": 1932,
+    "reasoningIncluded": 417,
+    "commands": 6,
+    "standardApiProxyUsd": 0.0746023,
+    "invoiceUsd": null,
+    "assertions": 184,
+    "failed": 0,
+    "incomplete": false,
+    "targets": {
+      "sv-SE": {
+        "sourceKeys": 8,
+        "targetKeys": 8,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 9
+      },
+      "ja-JP": {
+        "sourceKeys": 8,
+        "targetKeys": 8,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 9
+      }
+    }
+  },
+  {
+    "surface": "api",
+    "phase": "change2",
+    "source": "43d3053a764a24991d286c050d16f232b1c356c0",
+    "candidate": "7ac8fd7f30c6563fc7532b056f873ae373a8ea81",
+    "seconds": 124.52,
+    "input": 208936,
+    "cached": 180516,
+    "output": 2714,
+    "reasoningIncluded": 489,
+    "commands": 9,
+    "standardApiProxyUsd": 0.1020316,
+    "invoiceUsd": null,
+    "assertions": 188,
+    "failed": 0,
+    "incomplete": false,
+    "targets": {
+      "sv-SE": {
+        "sourceKeys": 9,
+        "targetKeys": 9,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 10
+      },
+      "ja-JP": {
+        "sourceKeys": 9,
+        "targetKeys": 9,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 10
+      }
+    }
+  },
+  {
+    "surface": "api",
+    "phase": "prepare",
+    "source": "ec57e49ba49272c0d5bc2d8fcbd854ef1ae847ee",
+    "candidate": "acb8ca62158343c6993b825523a1157098866ffc",
+    "seconds": 245.11,
+    "input": 243308,
+    "cached": 225324,
+    "output": 9508,
+    "reasoningIncluded": 5166,
+    "commands": 12,
+    "standardApiProxyUsd": 0.1535804,
+    "invoiceUsd": null,
+    "assertions": 180,
+    "failed": 0,
+    "incomplete": false,
+    "targets": {
+      "sv-SE": {
+        "sourceKeys": 7,
+        "targetKeys": 0,
+        "missing": [
+          "notice.title",
+          "notice.message",
+          "notice.reminder",
+          "invalidCount.title",
+          "invalidCount.message",
+          "notFound.title",
+          "notFound.message"
+        ],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [
+          "one.title",
+          "one.message",
+          "one.reminder",
+          "two.message",
+          "invalid.title",
+          "invalid.message",
+          "missing.title",
+          "missing.message"
+        ],
+        "unavailable": [],
+        "renderedSamples": 8
+      },
+      "ja-JP": {
+        "sourceKeys": 7,
+        "targetKeys": 0,
+        "missing": [
+          "notice.title",
+          "notice.message",
+          "notice.reminder",
+          "invalidCount.title",
+          "invalidCount.message",
+          "notFound.title",
+          "notFound.message"
+        ],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [
+          "one.title",
+          "one.message",
+          "one.reminder",
+          "two.message",
+          "invalid.title",
+          "invalid.message",
+          "missing.title",
+          "missing.message"
+        ],
+        "unavailable": [],
+        "renderedSamples": 8
+      }
+    }
+  },
+  {
+    "surface": "site",
+    "phase": "launch",
+    "source": "41fd438a9786040cf27014ab395d1bcb33cd1755",
+    "candidate": "ecd6b13de32923aa42b50700aded48fdaf24719c",
+    "seconds": 427.15,
+    "input": 1072186,
+    "cached": 1024711,
+    "output": 16449,
+    "reasoningIncluded": 5020,
+    "commands": 26,
+    "standardApiProxyUsd": 0.3619111,
+    "invoiceUsd": null,
+    "assertions": 36,
+    "failed": 0,
+    "incomplete": false,
+    "targets": {
+      "sv-SE": {
+        "sourceKeys": 23,
+        "targetKeys": 23,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 6
+      },
+      "ja-JP": {
+        "sourceKeys": 23,
+        "targetKeys": 23,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 6
+      }
+    }
+  },
+  {
+    "surface": "site",
+    "phase": "change1",
+    "source": "ecd6b13de32923aa42b50700aded48fdaf24719c",
+    "candidate": "6fca90b937c81649cde968bac5af83c4b66ff675",
+    "seconds": 85.6,
+    "input": 121212,
+    "cached": 89875,
+    "output": 2155,
+    "reasoningIncluded": 791,
+    "commands": 7,
+    "standardApiProxyUsd": 0.0932115,
+    "invoiceUsd": null,
+    "assertions": 40,
+    "failed": 0,
+    "incomplete": false,
+    "targets": {
+      "sv-SE": {
+        "sourceKeys": 24,
+        "targetKeys": 24,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 7
+      },
+      "ja-JP": {
+        "sourceKeys": 24,
+        "targetKeys": 24,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 7
+      }
+    }
+  },
+  {
+    "surface": "site",
+    "phase": "change2",
+    "source": "6fca90b937c81649cde968bac5af83c4b66ff675",
+    "candidate": "7c29d596e6ee8cedccb574ab2c2a1717653d3def",
+    "seconds": 84.79,
+    "input": 249678,
+    "cached": 230303,
+    "output": 2227,
+    "reasoningIncluded": 347,
+    "commands": 11,
+    "standardApiProxyUsd": 0.0840503,
+    "invoiceUsd": null,
+    "assertions": 44,
+    "failed": 0,
+    "incomplete": false,
+    "targets": {
+      "sv-SE": {
+        "sourceKeys": 25,
+        "targetKeys": 25,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 8
+      },
+      "ja-JP": {
+        "sourceKeys": 25,
+        "targetKeys": 25,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 8
+      }
+    }
+  },
+  {
+    "surface": "app",
+    "phase": "launch",
+    "source": "0855fc3a3c4071e73348f0bce04df168a403f60f",
+    "candidate": "47f9ff0530513a74f82ae665e1bfa0b664d2fecc",
+    "seconds": 482.75,
+    "input": 1099517,
+    "cached": 1054118,
+    "output": 17781,
+    "reasoningIncluded": 6594,
+    "commands": 32,
+    "standardApiProxyUsd": 0.3740198,
+    "invoiceUsd": null,
+    "assertions": 48,
+    "failed": 0,
+    "incomplete": false,
+    "targets": {
+      "sv-SE": {
+        "sourceKeys": 26,
+        "targetKeys": 26,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 3
+      },
+      "ja-JP": {
+        "sourceKeys": 26,
+        "targetKeys": 26,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 3
+      }
+    }
+  },
+  {
+    "surface": "app",
+    "phase": "change1",
+    "source": "47f9ff0530513a74f82ae665e1bfa0b664d2fecc",
+    "candidate": "4efe424c407436e07c6b626558e033b5a60e6ecd",
+    "seconds": 228.44,
+    "input": 434668,
+    "cached": 409126,
+    "output": 7797,
+    "reasoningIncluded": 2375,
+    "commands": 16,
+    "standardApiProxyUsd": 0.1699666,
+    "invoiceUsd": null,
+    "assertions": 52,
+    "failed": 0,
+    "incomplete": false,
+    "targets": {
+      "sv-SE": {
+        "sourceKeys": 27,
+        "targetKeys": 27,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 4
+      },
+      "ja-JP": {
+        "sourceKeys": 27,
+        "targetKeys": 27,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 4
+      }
+    }
+  },
+  {
+    "surface": "app",
+    "phase": "change2",
+    "source": "4efe424c407436e07c6b626558e033b5a60e6ecd",
+    "candidate": "4eeb38755e1db08a24303e98e659c9565d38e51f",
+    "seconds": 178.83,
+    "input": 471409,
+    "cached": 448433,
+    "output": 5483,
+    "reasoningIncluded": 1525,
+    "commands": 17,
+    "standardApiProxyUsd": 0.1456253,
+    "invoiceUsd": null,
+    "assertions": 56,
+    "failed": 0,
+    "incomplete": false,
+    "targets": {
+      "sv-SE": {
+        "sourceKeys": 28,
+        "targetKeys": 28,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 5
+      },
+      "ja-JP": {
+        "sourceKeys": 28,
+        "targetKeys": 28,
+        "missing": [],
+        "identical": [],
+        "placeholderMismatch": [],
+        "renderedSameAsEnglish": [],
+        "unavailable": [],
+        "renderedSamples": 5
+      }
+    }
+  }
+]

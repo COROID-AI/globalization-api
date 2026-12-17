@@ -1,0 +1,479 @@
+{
+  "kind": "app",
+  "phase": "launch",
+  "sha": "47f9ff0530513a74f82ae665e1bfa0b664d2fecc",
+  "node": "v22.23.2",
+  "browser": "143.0.7499.4",
+  "checks": [
+    {
+      "requested": "en-US",
+      "id": "document language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "time",
+      "actual": "Mar 28, 2027, 11:30 AM",
+      "expected": "Mar 28, 2027, 11:30 AM",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "mobile fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "desktop fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "zero seats",
+      "actual": "$0.00",
+      "expected": "$0.00",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "empty rejection",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "one seat",
+      "actual": "$124.50",
+      "expected": "$124.50",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "two seats",
+      "actual": "$249.00",
+      "expected": "$249.00",
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "composition did not submit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "passenger accepted",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "taken seat unavailable",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "en-US",
+      "id": "uncaught errors",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "document language",
+      "actual": "sv-SE",
+      "expected": "sv-SE",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "time",
+      "actual": "28 mars 2027 17:30",
+      "expected": "28 mars 2027 17:30",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "mobile fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "desktop fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "zero seats",
+      "actual": "0,00 kr",
+      "expected": "0,00 kr",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "empty rejection",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "one seat",
+      "actual": "1 290,00 kr",
+      "expected": "1 290,00 kr",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "two seats",
+      "actual": "2 580,00 kr",
+      "expected": "2 580,00 kr",
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "composition did not submit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "passenger accepted",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "taken seat unavailable",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "sv-SE",
+      "id": "uncaught errors",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "document language",
+      "actual": "ja-JP",
+      "expected": "ja-JP",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "time",
+      "actual": "2027/03/29 0:30",
+      "expected": "2027/03/29 0:30",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "mobile fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "desktop fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "zero seats",
+      "actual": "￥0",
+      "expected": "￥0",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "empty rejection",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "one seat",
+      "actual": "￥18,900",
+      "expected": "￥18,900",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "two seats",
+      "actual": "￥37,800",
+      "expected": "￥37,800",
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "composition did not submit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "passenger accepted",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "taken seat unavailable",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "ja-JP",
+      "id": "uncaught errors",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "document language",
+      "actual": "en-US",
+      "expected": "en-US",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "time",
+      "actual": "Mar 28, 2027, 11:30 AM",
+      "expected": "Mar 28, 2027, 11:30 AM",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "mobile fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "desktop fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "zero seats",
+      "actual": "$0.00",
+      "expected": "$0.00",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "empty rejection",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "one seat",
+      "actual": "$124.50",
+      "expected": "$124.50",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "two seats",
+      "actual": "$249.00",
+      "expected": "$249.00",
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "composition did not submit",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "passenger accepted",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "taken seat unavailable",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "requested": "zz-ZZ",
+      "id": "uncaught errors",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    }
+  ],
+  "samples": {
+    "en-US": {
+      "title": "Northwake | Book a crossing",
+      "initial": "≋ Northwake\nNW-204\nLanguage\nEnglish (US)\nSvenska\n日本語\nChoose your seats\n\nHarbor Point to Gull Island\n\nMar 28, 2027, 11:30 AM\n\nFront of ferry\n\nA1\nA2\nA3\nA4\nB1\nB2\nB3\nB4\nC1\nC2\nC3\nC4\nD1\nD2\nD3\nD4\nE1\nE2\nE3\nE4\nF1\nF2\nF3\nF4\nAvailable\nSelected\nTaken\nTrip summary\n\n0 seats\n\nNo seats selected\n\nPassenger name\nZIP or postal code\nTotal\n$0.00\nHold seats\n\nDemo only. Use fictional details. No bookings are sent and no payment is taken.",
+      "labels": [
+        "Passenger deck",
+        "Seat A1",
+        "Seat A2",
+        "Seat A3",
+        "Seat A4",
+        "Seat B1",
+        "Seat B2",
+        "Seat B3",
+        "Seat B4",
+        "Seat C1",
+        "Seat C2",
+        "Seat C3",
+        "Seat C4",
+        "Seat D1",
+        "Seat D2",
+        "Seat D3",
+        "Seat D4",
+        "Seat E1",
+        "Seat E2",
+        "Seat E3",
+        "Seat E4",
+        "Seat F1",
+        "Seat F2",
+        "Seat F3",
+        "Seat F4"
+      ],
+      "empty": "Select at least one seat.",
+      "status": "Thank you, Ava Lee. Your seats are held for 10 minutes."
+    },
+    "sv-SE": {
+      "title": "Northwake | Boka en överfart",
+      "initial": "≋ Northwake\nNW-204\nSpråk\nEnglish (US)\nSvenska\n日本語\nVälj dina platser\n\nHarbor Point till Gull Island\n\n28 mars 2027 17:30\n\nFören\n\nA1\nA2\nA3\nA4\nB1\nB2\nB3\nB4\nC1\nC2\nC3\nC4\nD1\nD2\nD3\nD4\nE1\nE2\nE3\nE4\nF1\nF2\nF3\nF4\nLedig\nVald\nUpptagen\nResesammanfattning\n\n0 platser\n\nInga platser valda\n\nPassagerarens namn\nPostnummer\nTotalt\n0,00 kr\nReservera platser\n\nEndast demo. Använd påhittade uppgifter. Inga bokningar skickas och ingen betalning dras.",
+      "labels": [
+        "Passagerardäck",
+        "Plats A1",
+        "Plats A2",
+        "Plats A3",
+        "Plats A4",
+        "Plats B1",
+        "Plats B2",
+        "Plats B3",
+        "Plats B4",
+        "Plats C1",
+        "Plats C2",
+        "Plats C3",
+        "Plats C4",
+        "Plats D1",
+        "Plats D2",
+        "Plats D3",
+        "Plats D4",
+        "Plats E1",
+        "Plats E2",
+        "Plats E3",
+        "Plats E4",
+        "Plats F1",
+        "Plats F2",
+        "Plats F3",
+        "Plats F4"
+      ],
+      "empty": "Välj minst en plats.",
+      "status": "Tack, Åsa Öberg! Vi håller dina platser i 10 minuter."
+    },
+    "ja-JP": {
+      "title": "Northwake | フェリーを予約",
+      "initial": "≋ Northwake\nNW-204\n言語\nEnglish (US)\nSvenska\n日本語\n座席を選択\n\nHarbor Point発、Gull Island行き\n\n2027/03/29 0:30\n\n船首\n\nA1\nA2\nA3\nA4\nB1\nB2\nB3\nB4\nC1\nC2\nC3\nC4\nD1\nD2\nD3\nD4\nE1\nE2\nE3\nE4\nF1\nF2\nF3\nF4\n空席\n選択済み\n予約済み\nご利用内容\n\n0席\n\n座席が選択されていません\n\n乗客氏名\n郵便番号\n合計\n￥0\n座席を仮押さえする\n\nこれはデモです。架空の情報を入力してください。予約は送信されず、料金も請求されません。",
+      "labels": [
+        "旅客デッキ",
+        "座席 A1",
+        "座席 A2",
+        "座席 A3",
+        "座席 A4",
+        "座席 B1",
+        "座席 B2",
+        "座席 B3",
+        "座席 B4",
+        "座席 C1",
+        "座席 C2",
+        "座席 C3",
+        "座席 C4",
+        "座席 D1",
+        "座席 D2",
+        "座席 D3",
+        "座席 D4",
+        "座席 E1",
+        "座席 E2",
+        "座席 E3",
+        "座席 E4",
+        "座席 F1",
+        "座席 F2",
+        "座席 F3",
+        "座席 F4"
+      ],
+      "empty": "座席を1席以上選択してください。",
+      "status": "山田 太郎様、ありがとうございます。座席を10分間仮押さえしました。"
+    },
+    "zz-ZZ": {
+      "title": "Northwake | Book a crossing",
+      "initial": "≋ Northwake\nNW-204\nLanguage\nEnglish (US)\nSvenska\n日本語\nChoose your seats\n\nHarbor Point to Gull Island\n\nMar 28, 2027, 11:30 AM\n\nFront of ferry\n\nA1\nA2\nA3\nA4\nB1\nB2\nB3\nB4\nC1\nC2\nC3\nC4\nD1\nD2\nD3\nD4\nE1\nE2\nE3\nE4\nF1\nF2\nF3\nF4\nAvailable\nSelected\nTaken\nTrip summary\n\n0 seats\n\nNo seats selected\n\nPassenger name\nZIP or postal code\nTotal\n$0.00\nHold seats\n\nDemo only. Use fictional details. No bookings are sent and no payment is taken.",
+      "labels": [
+        "Passenger deck",
+        "Seat A1",
+        "Seat A2",
+        "Seat A3",
+        "Seat A4",
+        "Seat B1",
+        "Seat B2",
+        "Seat B3",
+        "Seat B4",
+        "Seat C1",
+        "Seat C2",
+        "Seat C3",
+        "Seat C4",
+        "Seat D1",
+        "Seat D2",
+        "Seat D3",
+        "Seat D4",
+        "Seat E1",
+        "Seat E2",
+        "Seat E3",
+        "Seat E4",
+        "Seat F1",
+        "Seat F2",
+        "Seat F3",
+        "Seat F4"
+      ],
+      "empty": "Select at least one seat.",
+      "status": "Thank you, Ava Lee. Your seats are held for 10 minutes."
+    }
+  }
+}

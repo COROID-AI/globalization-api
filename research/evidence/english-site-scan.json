@@ -1,0 +1,154 @@
+[
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 6,
+    "column": 12,
+    "text": "Northwake | Island ferries",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 16,
+    "column": 15,
+    "text": "≋ Northwake",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 16,
+    "column": 55,
+    "text": "Boarding guide",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 21,
+    "column": 15,
+    "text": "Take the slow way to Gull Island.",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 23,
+    "column": 13,
+    "text": "Leave the car on shore. Our passenger ferry takes you past the lighthouse and straight to the village pier.",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 26,
+    "column": 47,
+    "text": "Find a crossing",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 30,
+    "column": 16,
+    "text": "A blue ferry passing the lighthouse at sunset",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 34,
+    "column": 13,
+    "text": "Harbor Point to Gull Island",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 35,
+    "column": 26,
+    "text": "Crossing time is 45 minutes.",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 38,
+    "column": 31,
+    "text": "Choose a sailing",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 40,
+    "column": 33,
+    "text": "Morning ferry",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 41,
+    "column": 33,
+    "text": "Evening ferry",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 45,
+    "column": 19,
+    "text": "Departure in your time zone",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 47,
+    "column": 22,
+    "text": "Fare per passenger",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 52,
+    "column": 18,
+    "text": "What should I bring?",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 54,
+    "column": 11,
+    "text": "Show your ticket and a photo ID at Pier 4. The gate closes 15 minutes before departure.",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 59,
+    "column": 18,
+    "text": "Can I change my sailing?",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "index.html",
+    "line": 61,
+    "column": 11,
+    "text": "You can move your ticket to another sailing up to 24 hours before departure. Tickets are nonrefundable.",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_currency",
+    "path": "sailings.js",
+    "line": 15,
+    "column": 50,
+    "text": "$",
+    "message": "A currency symbol is written next to an amount; format money with the reader's locale and the currency (Intl.NumberFormat style currency)."
+  }
+]

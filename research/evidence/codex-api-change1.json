@@ -1,0 +1,36 @@
+{
+  "surface": "api",
+  "phase": "change1",
+  "tool": "codex-cli 0.166.0",
+  "model": "gpt-6.2-sol",
+  "args": [
+    "exec",
+    "--ignore-user-config",
+    "--sandbox",
+    "workspace-write",
+    "--ephemeral",
+    "--json",
+    "-m",
+    "gpt-6.2-sol",
+    "-c",
+    "model_reasoning_effort=\"high\"",
+    "-"
+  ],
+  "source": "9881550af7fd0a32ba31d4bb863e269a69b0d803",
+  "promptSha256": "8731fe8b2894c7a5b26a8d50af996164e6da41f495a5ae35ce9655e7ebb34754",
+  "start": "2026-12-17T12:59:03.456Z",
+  "seconds": 57.01,
+  "code": 0,
+  "signal": null,
+  "turns": [
+    {
+      "input_tokens": 103435,
+      "cached_input_tokens": 79783,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1932,
+      "reasoning_output_tokens": 417
+    }
+  ],
+  "commands": 6,
+  "actualUSD": null
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "code": "hardcoded_text",
+    "path": "src.jsx",
+    "line": 45,
+    "column": 17,
+    "text": "≋ Northwake",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  },
+  {
+    "code": "hardcoded_text",
+    "path": "src.jsx",
+    "line": 46,
+    "column": 15,
+    "text": "NW-204",
+    "message": "Text a person reads is written into the code; put it in the catalogue and use its key."
+  }
+]

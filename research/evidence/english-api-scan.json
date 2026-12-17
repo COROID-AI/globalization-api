@@ -1,0 +1,10 @@
+[
+  {
+    "code": "hardcoded_currency",
+    "path": "http.js",
+    "line": 44,
+    "column": 12,
+    "text": "$",
+    "message": "A currency symbol is written next to an amount; format money with the reader's locale and the currency (Intl.NumberFormat style currency)."
+  }
+]
