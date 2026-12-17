@@ -9,5 +9,8 @@
   "scripts": {
     "start": "node server.js",
     "test": "node --test"
+  },
+  "dependencies": {
+    "intl-messageformat": "10.7.18"
   }
 }
