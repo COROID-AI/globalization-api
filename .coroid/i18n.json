@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "cli": {
+    "version": "1.24.0",
+    "sha256": "df0bc221dca7ae90336abf3621746f579bcf8540e07f47b99b56b35d0d4c0c48"
+  },
+  "sourceLocale": "en-US",
+  "catalogs": [
+    {
+      "id": "ui",
+      "format": "icu-json",
+      "source": "locales/{locale}.json",
+      "keyStyle": "flat"
+    }
+  ],
+  "targetLocales": [
+    "sv-SE",
+    "ja-JP"
+  ],
+  "protectedTerms": [
+    "globalization-api",
+    "Northwake"
+  ],
+  "context": "Northwake is a fictional passenger ferry. Follow the localization brief in README.md, including dynamic messages and errors. Keep the sailing facts and restrictions. Readers book and check crossings in the US, Sweden and Japan.",
+  "world": {
+    "formatter": "Intl.NumberFormat and Intl.DateTimeFormat with the reader's locale"
+  }
+}
