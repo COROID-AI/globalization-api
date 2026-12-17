@@ -6,6 +6,7 @@ const sourceLocale = "en-US";
 const noticePath = "/notice";
 const minCount = 1;
 const maxCount = 6;
+const bicycleLimit = 2;
 const departure = "2027-03-28T15:30:00Z";
 
 function loadCatalog(locale) {
@@ -102,6 +103,7 @@ export const server = createServer((req, res) => {
     title: render("notice.title", { brand: "Northwake" }),
     message: render("notice.message", { bookingId: "NW-204", count }),
     reminder: render("notice.reminder", { pier: 4, minutes: 15 }),
+    bikes: render("notice.bikes", { limit: bicycleLimit }),
     when: market.when,
     price: market.priceFormat.format(totalMinor / market.minorPerMajor),
   });

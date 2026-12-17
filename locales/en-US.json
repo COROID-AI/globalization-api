@@ -2,6 +2,7 @@
   "notice.title": "Your {brand} crossing is confirmed",
   "notice.message": "Booking {bookingId} covers {count, plural, one {# passenger} other {# passengers}}.",
   "notice.reminder": "Board at Pier {pier, number}. The gate closes {minutes, plural, one {# minute} other {# minutes}} before departure.",
+  "notice.bikes": "Each sailing allows up to {limit, plural, one {# bicycle} other {# bicycles}}. No reservation is required.",
   "invalidCount.title": "Check your group size",
   "invalidCount.message": "Choose between {min, number} and {max, number} passengers.",
   "notFound.title": "Route not found",
