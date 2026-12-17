@@ -2,6 +2,7 @@
   "notice.title": "Din {brand}-överfart är bekräftad",
   "notice.message": "Bokningen {bookingId} omfattar {count, plural, one {# passagerare} other {# passagerare}}.",
   "notice.reminder": "Gå ombord vid pir {pier, number}. Porten stängs {minutes, plural, one {# minut} other {# minuter}} före avgång.",
+  "notice.bikes": "Varje avgång tillåter upp till {limit,plural,one{# cykel} other{# cyklar}}. Ingen reservation behövs.",
   "invalidCount.title": "Kontrollera gruppstorleken",
   "invalidCount.message": "Välj mellan {min, number} och {max, number} passagerare.",
   "notFound.title": "Rutt hittades inte",
