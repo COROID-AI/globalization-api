@@ -1,0 +1,17 @@
+{
+  "confirmed": {
+    "title": "Northwakeの乗船予約が確定しました",
+    "message": {
+      "other": "予約番号{booking}のご乗船人数は{count}名です。"
+    },
+    "reminder": "{pier}番桟橋でご乗船ください。乗船口は出航の{minutes}分前に閉まります。"
+  },
+  "invalidCount": {
+    "title": "乗船人数をご確認ください",
+    "message": "乗船人数は{min}〜{max}名の範囲で指定してください。"
+  },
+  "notFound": {
+    "title": "リクエスト先が見つかりません",
+    "message": "乗船案内は {path} でリクエストしてください。"
+  }
+}

@@ -1,46 +1,64 @@
 import { createServer } from "node:http";
+import { formatMessage, getLocalization } from "./localization.js";
+
+const noticePath = "/notice";
+const minPassengers = 1;
+const maxPassengers = 6;
+const departure = "2027-03-28T15:30:00Z";
+
 export const server = createServer((req, res) => {
   const url = new URL(req.url, "http://localhost");
+  const localization = getLocalization(url.searchParams.get("locale"));
+  const { catalog, currency, number, pluralRules } = localization;
+
   function send(status, body) {
     res.writeHead(status, {
       "Content-Type": "application/json; charset=utf-8",
-      "Content-Language": "en-US",
+      "Content-Language": localization.locale,
     });
     res.end(JSON.stringify(body));
   }
-  if (url.pathname != "/notice")
+
+  if (url.pathname !== noticePath) {
     return send(404, {
       code: "NOT_FOUND",
-      title: "Route not found",
-      message: "Request a boarding notice at /notice.",
+      title: catalog.notFound.title,
+      message: formatMessage(catalog.notFound.message, { path: noticePath }),
     });
-  const raw = url.searchParams.get("count") ?? "1";
-  if (!/^[1-6]$/.test(raw))
+  }
+
+  const raw = url.searchParams.get("count") ?? String(minPassengers);
+  const count = Number(raw);
+  if (!/^[0-9]$/.test(raw) || count < minPassengers || count > maxPassengers) {
     return send(400, {
       code: "INVALID_COUNT",
-      title: "Check your group size",
-      message: "Choose between 1 and 6 passengers.",
+      title: catalog.invalidCount.title,
+      message: formatMessage(catalog.invalidCount.message, {
+        min: number.format(minPassengers),
+        max: number.format(maxPassengers),
+      }),
     });
-  const count = Number(raw),
-    departure = "2027-03-28T15:30:00Z",
-    totalMinor = 12450 * count;
+  }
+
+  const totalMinor = localization.fareMinor * count;
+  const { title, message, reminder } = catalog.confirmed;
+  const passengerMessage = message[pluralRules.select(count)] ?? message.other;
   send(200, {
     code: "CONFIRMED",
     count,
     totalMinor,
-    currency: "USD",
+    currency,
     departure,
-    title: "Your Northwake crossing is confirmed",
-    message:
-      "Booking NW-204 covers " +
-      count +
-      (count === 1 ? " passenger." : " passengers."),
-    reminder: "Board at Pier 4. The gate closes 15 minutes before departure.",
-    when: new Date(departure).toLocaleString("en-US", {
-      timeZone: "America/New_York",
-      dateStyle: "medium",
-      timeStyle: "short",
+    title,
+    message: formatMessage(passengerMessage, {
+      booking: "NW-204",
+      count: number.format(count),
     }),
-    price: "$" + (totalMinor / 100).toFixed(2),
+    reminder: formatMessage(reminder, {
+      pier: number.format(4),
+      minutes: number.format(15),
+    }),
+    when: localization.dateTime.format(new Date(departure)),
+    price: localization.formatPrice(totalMinor),
   });
 });

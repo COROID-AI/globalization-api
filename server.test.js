@@ -3,25 +3,138 @@ import assert from "node:assert/strict";
 import { once } from "node:events";
 import { server } from "./http.js";
 
-test("English baseline over HTTP", async (t) => {
+const departure = "2027-03-28T15:30:00Z";
+const markets = {
+  "en-US": {
+    fare: 124.5,
+    minorUnits: 100,
+    currency: "USD",
+    timeZone: "America/New_York",
+    title: "Your Northwake crossing is confirmed",
+    message: (count) =>
+      count === 1
+        ? "Booking NW-204 covers 1 passenger."
+        : `Booking NW-204 covers ${count} passengers.`,
+    reminder: "Board at Pier 4. The gate closes 15 minutes before departure.",
+    invalidCount: {
+      code: "INVALID_COUNT",
+      title: "Check your group size",
+      message: "Choose between 1 and 6 passengers.",
+    },
+    notFound: {
+      code: "NOT_FOUND",
+      title: "Route not found",
+      message: "Request a boarding notice at /notice.",
+    },
+  },
+  "sv-SE": {
+    fare: 1290,
+    minorUnits: 100,
+    currency: "SEK",
+    timeZone: "Europe/Stockholm",
+    title: "Din resa med Northwake är bekräftad",
+    message: (count) => `Bokning NW-204 gäller ${count} passagerare.`,
+    reminder: "Gå ombord vid pir 4. Gaten stänger 15 minuter före avgång.",
+    invalidCount: {
+      code: "INVALID_COUNT",
+      title: "Kontrollera antalet passagerare",
+      message: "Välj mellan 1 och 6 passagerare.",
+    },
+    notFound: {
+      code: "NOT_FOUND",
+      title: "Sökvägen hittades inte",
+      message: "Begär ett ombordstigningsbesked via /notice.",
+    },
+  },
+  "ja-JP": {
+    fare: 18_900,
+    minorUnits: 1,
+    currency: "JPY",
+    timeZone: "Asia/Tokyo",
+    title: "Northwakeの乗船予約が確定しました",
+    message: (count) => `予約番号NW-204のご乗船人数は${count}名です。`,
+    reminder: "4番桟橋でご乗船ください。乗船口は出航の15分前に閉まります。",
+    invalidCount: {
+      code: "INVALID_COUNT",
+      title: "乗船人数をご確認ください",
+      message: "乗船人数は1〜6名の範囲で指定してください。",
+    },
+    notFound: {
+      code: "NOT_FOUND",
+      title: "リクエスト先が見つかりません",
+      message: "乗船案内は /notice でリクエストしてください。",
+    },
+  },
+};
+
+function expectedNotice(locale, count) {
+  const market = markets[locale];
+  return {
+    code: "CONFIRMED",
+    count,
+    totalMinor: market.fare * market.minorUnits * count,
+    currency: market.currency,
+    departure,
+    title: market.title,
+    message: market.message(count),
+    reminder: market.reminder,
+    when: new Date(departure).toLocaleString(locale, {
+      timeZone: market.timeZone,
+      dateStyle: "medium",
+      timeStyle: "short",
+    }),
+    price: (market.fare * count).toLocaleString(locale, {
+      style: "currency",
+      currency: market.currency,
+    }),
+  };
+}
+
+test("Boarding notices over HTTP", async (t) => {
   server.listen(0, "127.0.0.1");
-  t.after(() => server.close());
+  t.after(() => new Promise((resolve) => server.close(resolve)));
   await once(server, "listening");
-  const get = (path) =>
-    fetch("http://127.0.0.1:" + server.address().port + path);
-  assert.equal((await get("/missing")).status, 404);
-  for (const count of [1, 2, 6]) {
-    const response = await get("/notice?count=" + count);
-    assert.equal(response.status, 200);
-    const notice = await response.json();
-    assert.equal(notice.code, "CONFIRMED");
-    assert.equal(notice.totalMinor, count * 12450);
-    assert.equal(notice.departure, "2027-03-28T15:30:00Z");
-    assert.match(
-      notice.message,
-      new RegExp(count + " passenger" + (count === 1 ? "" : "s") + "\\b"),
+
+  const origin = `http://127.0.0.1:${server.address().port}`;
+  async function assertResponse(path, locale, status, body) {
+    const response = await fetch(origin + path);
+    assert.equal(response.status, status, path);
+    assert.equal(response.headers.get("content-language"), locale, path);
+    assert.equal(
+      response.headers.get("content-type"),
+      "application/json; charset=utf-8",
+      path,
     );
+    assert.deepEqual(await response.json(), body, path);
   }
-  for (const count of ["0", "7", "", "1.5", "2x", "-1"])
-    assert.equal((await get("/notice?count=" + count)).status, 400);
+
+  for (const [locale, market] of Object.entries(markets)) {
+    await t.test(`${locale} confirmations and errors`, async () => {
+      const notice = `/notice?locale=${locale}`;
+      await assertResponse(notice, locale, 200, expectedNotice(locale, 1));
+      for (const count of [1, 2, 3, 4, 5, 6]) {
+        await assertResponse(
+          `${notice}&count=${count}`,
+          locale,
+          200,
+          expectedNotice(locale, count),
+        );
+      }
+      for (const count of ["0", "7", "", "1.5", "2x", "-1", "02", "2 ", "２"]) {
+        const path = `${notice}&count=${encodeURIComponent(count)}`;
+        await assertResponse(path, locale, 400, market.invalidCount);
+      }
+      await assertResponse(`/missing?locale=${locale}&count=0`, locale, 404, market.notFound);
+    });
+  }
+
+  await t.test("Missing, empty, and unsupported locales use en-US", async () => {
+    const locale = "en-US";
+    const market = markets[locale];
+    for (const localeQuery of ["", "&locale=", "&locale=fr-FR", "&locale=__proto__"]) {
+      await assertResponse(`/notice?count=2${localeQuery}`, locale, 200, expectedNotice(locale, 2));
+      await assertResponse(`/notice?count=0${localeQuery}`, locale, 400, market.invalidCount);
+      await assertResponse(`/missing?count=0${localeQuery}`, locale, 404, market.notFound);
+    }
+  });
 });

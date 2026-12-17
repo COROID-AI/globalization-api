@@ -1,0 +1,18 @@
+{
+  "confirmed": {
+    "title": "Your Northwake crossing is confirmed",
+    "message": {
+      "one": "Booking {booking} covers {count} passenger.",
+      "other": "Booking {booking} covers {count} passengers."
+    },
+    "reminder": "Board at Pier {pier}. The gate closes {minutes} minutes before departure."
+  },
+  "invalidCount": {
+    "title": "Check your group size",
+    "message": "Choose between {min} and {max} passengers."
+  },
+  "notFound": {
+    "title": "Route not found",
+    "message": "Request a boarding notice at {path}."
+  }
+}

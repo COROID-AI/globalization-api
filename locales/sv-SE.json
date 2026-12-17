@@ -1,0 +1,17 @@
+{
+  "confirmed": {
+    "title": "Din resa med Northwake är bekräftad",
+    "message": {
+      "other": "Bokning {booking} gäller {count} passagerare."
+    },
+    "reminder": "Gå ombord vid pir {pier}. Gaten stänger {minutes} minuter före avgång."
+  },
+  "invalidCount": {
+    "title": "Kontrollera antalet passagerare",
+    "message": "Välj mellan {min} och {max} passagerare."
+  },
+  "notFound": {
+    "title": "Sökvägen hittades inte",
+    "message": "Begär ett ombordstigningsbesked via {path}."
+  }
+}
