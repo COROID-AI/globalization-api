@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import {
   SOURCE_LOCALE,
   SUPPORTED_LOCALES,
@@ -138,6 +138,7 @@ test("bundled catalogs pass every catalog check", () => {
     "notice.message",
     "notice.reminder",
     "notice.bikes",
+    "notice.lock",
     "error.NOT_FOUND.title",
     "error.NOT_FOUND.message",
     "error.INVALID_COUNT.title",
@@ -192,23 +193,23 @@ test("translations are complete and keep names and IDs intact", () => {
 });
 
 test("the bicycle policy is one whole message with each locale's plural forms", () => {
-  // The product limit is 2; 1 exercises the singular, and 21 shows that CLDR
-  // rules, not a trailing digit, pick the form.
+  // The product limit is 1, the singular; 2 exercises the plural, and 21
+  // shows that CLDR rules, not a trailing digit, pick the form.
   const expected = {
     "en-US": [
-      "Each sailing allows up to 1 bicycle. No reservation is required.",
-      "Each sailing allows up to 2 bicycles. No reservation is required.",
-      "Each sailing allows up to 21 bicycles. No reservation is required.",
+      "Each sailing allows up to 1 bicycle. Advance reservation is required.",
+      "Each sailing allows up to 2 bicycles. Advance reservation is required.",
+      "Each sailing allows up to 21 bicycles. Advance reservation is required.",
     ],
     "sv-SE": [
-      "Högst 1 cykel får tas med på varje avgång. Ingen förbokning krävs.",
-      "Högst 2 cyklar får tas med på varje avgång. Ingen förbokning krävs.",
-      "Högst 21 cyklar får tas med på varje avgång. Ingen förbokning krävs.",
+      "Högst 1 cykel får tas med på varje avgång. Förbokning krävs.",
+      "Högst 2 cyklar får tas med på varje avgång. Förbokning krävs.",
+      "Högst 21 cyklar får tas med på varje avgång. Förbokning krävs.",
     ],
     "ja-JP": [
-      "各便につき、自転車は1台までお持ち込みいただけます。ご予約は不要です。",
-      "各便につき、自転車は2台までお持ち込みいただけます。ご予約は不要です。",
-      "各便につき、自転車は21台までお持ち込みいただけます。ご予約は不要です。",
+      "各便につき、自転車は1台までお持ち込みいただけます。事前のご予約が必要です。",
+      "各便につき、自転車は2台までお持ち込みいただけます。事前のご予約が必要です。",
+      "各便につき、自転車は21台までお持ち込みいただけます。事前のご予約が必要です。",
     ],
   };
   for (const locale of SUPPORTED_LOCALES) {
@@ -223,5 +224,35 @@ test("the bicycle policy is one whole message with each locale's plural forms", 
     assert.equal(nodes.length, 1, locale);
     assert.deepEqual([nodes[0].type, nodes[0].name], ["plural", "limit"], locale);
     assert.throws(() => formatMessage(locale, "notice.bikes", {}), TypeError, locale);
+  }
+});
+
+test("production catalogs no longer carry the retired no-reservation copy", () => {
+  // Bicycles now need an advance reservation, so the old claim must not
+  // survive in any shipped catalog, under the bicycle id or any other.
+  const retired = [/no reservation/i, /ingen förbokning/i, /予約は?不要/];
+  const files = readdirSync(new URL("./locales/", import.meta.url)).filter((name) => name.endsWith(".json"));
+  for (const locale of SUPPORTED_LOCALES) assert.ok(files.includes(`${locale}.json`), locale);
+  for (const name of files) {
+    const catalog = JSON.parse(readFileSync(new URL(`./locales/${name}`, import.meta.url), "utf8"));
+    for (const [id, message] of Object.entries(catalog)) {
+      for (const pattern of retired) assert.doesNotMatch(message, pattern, `${name} "${id}"`);
+    }
+  }
+});
+
+test("the lock note is a separate plain sentence in every locale", () => {
+  const expected = {
+    "en-US": "Bring your own lock.",
+    "sv-SE": "Ta med eget lås.",
+    "ja-JP": "鍵はご自身でご用意ください。",
+  };
+  for (const locale of SUPPORTED_LOCALES) {
+    const source = catalogs.get(locale)["notice.lock"];
+    // One literal sentence, with no placeholders or plural forms to fill in.
+    assert.deepEqual(parseMessage(source), [expected[locale]], locale);
+    assert.equal(formatMessage(locale, "notice.lock"), expected[locale], locale);
+    // Its own message, not a sentence folded into the bicycle policy.
+    assert.equal(catalogs.get(locale)["notice.bikes"].includes(source), false, locale);
   }
 });

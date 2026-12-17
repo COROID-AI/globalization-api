@@ -23,8 +23,9 @@ test("English baseline over HTTP", async (t) => {
     );
     assert.equal(
       notice.bikes,
-      "Each sailing allows up to 2 bicycles. No reservation is required.",
+      "Each sailing allows up to 1 bicycle. Advance reservation is required.",
     );
+    assert.equal(notice.lock, "Bring your own lock.");
   }
   for (const count of ["0", "7", "", "1.5", "2x", "-1"])
     assert.equal((await get("/notice?count=" + count)).status, 400);

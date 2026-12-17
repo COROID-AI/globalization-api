@@ -1,6 +1,6 @@
 // Boarding notice content: fixed operational facts plus the market each
-// locale sells in. Only title, message, reminder, when, price and bikes are
-// localized.
+// locale sells in. Only title, message, reminder, when, price, bikes and lock
+// are localized.
 import { SUPPORTED_LOCALES, formatMessage } from "./i18n.js";
 
 export const NOTICE_PATH = "/notice";
@@ -10,9 +10,10 @@ export const MAX_PASSENGERS = 6;
 const BOOKING = "NW-204";
 const PIER = "4"; // an identifier, so it is never number-formatted
 const GATE_CLOSES_MINUTES = 15;
-// Bicycle policy: a cap per sailing (not per passenger or booking), with no
-// reservation. A quantity, so it gets the reader's digits and plural form.
-const BICYCLES_PER_SAILING = 2;
+// Bicycle policy: a cap per sailing (not per passenger or booking), and a
+// bicycle needs an advance reservation. A quantity, so it gets the reader's
+// digits and plural form.
+const BICYCLES_PER_SAILING = 1;
 
 // Each locale is its own market: per-passenger fares are separate market
 // prices, not exchange-rate conversions, and the departure is shown in that
@@ -77,8 +78,10 @@ export function noticeBody(locale, count) {
     }),
     when: market.when.format(new Date(DEPARTURE)),
     price: market.price.format(toDecimalString(totalMinor, market.digits)),
-    // Last, so every english-v1 field keeps its position and bytes.
+    // Appended after the english-v1 fields, which keep their position and
+    // bytes: the bicycle policy, then the separate lock note under it.
     bikes: formatMessage(locale, "notice.bikes", { limit: BICYCLES_PER_SAILING }),
+    lock: formatMessage(locale, "notice.lock"),
   };
 }
 
