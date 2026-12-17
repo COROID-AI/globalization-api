@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "entries": {
+    "notice.bikes": {
+      "sourceHash": "ec2d5a7025300e999db073596b9374ff97e1a9b439579209c102a84c5af4a268",
+      "translationHash": "547c3a52f7512aa17d61805dd51ccaabe92193e5adb69049bad1dc8be4c80f9c",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "contributionId": "2f29c98e-0933-49af-930b-3d28341d7442"
+    }
+  }
+}
