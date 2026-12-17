@@ -1,46 +1,30 @@
 import { createServer } from "node:http";
+import { resolveLocale } from "./i18n.js";
+import { NOTICE_PATH, errorBody, noticeBody, parseCount } from "./notice.js";
+
 export const server = createServer((req, res) => {
-  const url = new URL(req.url, "http://localhost");
+  const url = parseTarget(req.url);
+  const locale = resolveLocale(url?.searchParams.get("locale"));
   function send(status, body) {
     res.writeHead(status, {
       "Content-Type": "application/json; charset=utf-8",
-      "Content-Language": "en-US",
+      "Content-Language": locale,
     });
     res.end(JSON.stringify(body));
   }
-  if (url.pathname != "/notice")
-    return send(404, {
-      code: "NOT_FOUND",
-      title: "Route not found",
-      message: "Request a boarding notice at /notice.",
-    });
-  const raw = url.searchParams.get("count") ?? "1";
-  if (!/^[1-6]$/.test(raw))
-    return send(400, {
-      code: "INVALID_COUNT",
-      title: "Check your group size",
-      message: "Choose between 1 and 6 passengers.",
-    });
-  const count = Number(raw),
-    departure = "2027-03-28T15:30:00Z",
-    totalMinor = 12450 * count;
-  send(200, {
-    code: "CONFIRMED",
-    count,
-    totalMinor,
-    currency: "USD",
-    departure,
-    title: "Your Northwake crossing is confirmed",
-    message:
-      "Booking NW-204 covers " +
-      count +
-      (count === 1 ? " passenger." : " passengers."),
-    reminder: "Board at Pier 4. The gate closes 15 minutes before departure.",
-    when: new Date(departure).toLocaleString("en-US", {
-      timeZone: "America/New_York",
-      dateStyle: "medium",
-      timeStyle: "short",
-    }),
-    price: "$" + (totalMinor / 100).toFixed(2),
-  });
+  if (url?.pathname !== NOTICE_PATH)
+    return send(404, errorBody(locale, "NOT_FOUND"));
+  const count = parseCount(url.searchParams.get("count") ?? "1");
+  if (count === null) return send(400, errorBody(locale, "INVALID_COUNT"));
+  send(200, noticeBody(locale, count));
 });
+
+// A target such as "//[" is not a valid URL. It names no route, so it gets
+// the 404 instead of an exception that would stop the whole server.
+function parseTarget(target) {
+  try {
+    return new URL(target, "http://localhost");
+  } catch {
+    return null;
+  }
+}

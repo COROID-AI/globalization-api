@@ -1,0 +1,9 @@
+{
+  "notice.title": "Northwake のご乗船予約が確定しました",
+  "notice.message": "{count, plural, other {ご予約 {booking} は{count}名様分です。}}",
+  "notice.reminder": "{minutes, plural, other {{pier}番桟橋からご乗船ください。ゲートは出航の{minutes}分前に閉まります。}}",
+  "error.NOT_FOUND.title": "パスが見つかりません",
+  "error.NOT_FOUND.message": "乗船案内は {path} にリクエストしてください。",
+  "error.INVALID_COUNT.title": "人数をご確認ください",
+  "error.INVALID_COUNT.message": "乗船人数は{min}名から{max}名までの範囲でお選びください。"
+}

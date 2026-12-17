@@ -1,0 +1,9 @@
+{
+  "notice.title": "Your Northwake crossing is confirmed",
+  "notice.message": "{count, plural, one {Booking {booking} covers {count} passenger.} other {Booking {booking} covers {count} passengers.}}",
+  "notice.reminder": "{minutes, plural, one {Board at Pier {pier}. The gate closes {minutes} minute before departure.} other {Board at Pier {pier}. The gate closes {minutes} minutes before departure.}}",
+  "error.NOT_FOUND.title": "Route not found",
+  "error.NOT_FOUND.message": "Request a boarding notice at {path}.",
+  "error.INVALID_COUNT.title": "Check your group size",
+  "error.INVALID_COUNT.message": "Choose between {min} and {max} passengers."
+}
